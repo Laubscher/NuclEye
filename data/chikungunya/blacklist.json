@@ -10265,6 +10265,97 @@
       "accession": "AM258995.1",
       "reason": "trop_de_N",
       "recorded_at": "2026-10-09T17:11:32+00:00"
+    },
+    {
+      "accession": "OZ583142.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "OZ583141.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "OZ583138.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "OZ583137.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "OZ583136.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "OZ583133.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "OZ583132.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "OZ583130.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "OZ583129.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "OZ583126.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "OZ583122.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "OZ583121.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "PZ858876.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "QX833212.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-10T16:01:49+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "PZ863065.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "PZ863062.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "PZ863061.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-10T16:01:49+00:00"
+    },
+    {
+      "accession": "PZ737853.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-10T16:02:21+00:00"
     }
   ]
 }
