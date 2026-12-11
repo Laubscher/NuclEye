@@ -21,6 +21,95 @@
         }
       ],
       "last_updated": "2026-12-10T16:08:57+00:00"
+    },
+    {
+      "id": "measles",
+      "name": "Rougeole",
+      "reference": {
+        "id": "NC_001498.1",
+        "length": 15894,
+        "regions": [
+          {
+            "id": "N450",
+            "name": "N-450",
+            "start": 1233,
+            "end": 1682
+          }
+        ]
+      },
+      "sets": [
+        {
+          "id": "Rougeole_CDC",
+          "name": "Rougeole CDC",
+          "file": "measles/Rougeole_CDC/data.json"
+        },
+        {
+          "id": "MeVA_Roy_2017",
+          "name": "MeVA - Roy 2017 (génotype A)",
+          "file": "measles/MeVA_Roy_2017/data.json"
+        },
+        {
+          "id": "Pabbaraju_2019_H_WT",
+          "name": "Pabbaraju 2019 - gène H - sauvage présomptif",
+          "file": "measles/Pabbaraju_2019_H_WT/data.json"
+        },
+        {
+          "id": "Pabbaraju_2019_H_Schwarz_Moraten",
+          "name": "Pabbaraju 2019 - gène H - Schwarz/Moraten",
+          "file": "measles/Pabbaraju_2019_H_Schwarz_Moraten/data.json"
+        },
+        {
+          "id": "Pabbaraju_2019_L",
+          "name": "Pabbaraju 2019 - gène L",
+          "file": "measles/Pabbaraju_2019_L/data.json"
+        }
+      ],
+      "last_updated": "2026-12-11"
+    },
+    {
+      "id": "measles_vaccine",
+      "name": "Rougeole vaccinale",
+      "reference": {
+        "id": "NC_001498.1",
+        "length": 15894,
+        "regions": [
+          {
+            "id": "N450",
+            "name": "N-450",
+            "start": 1233,
+            "end": 1682
+          }
+        ]
+      },
+      "sets": [
+        {
+          "id": "Rougeole_CDC",
+          "name": "Rougeole CDC",
+          "file": "measles_vaccine/Rougeole_CDC/data.json"
+        },
+        {
+          "id": "MeVA_Roy_2017",
+          "name": "MeVA - Roy 2017 (génotype A)",
+          "file": "measles_vaccine/MeVA_Roy_2017/data.json"
+        },
+        {
+          "id": "Pabbaraju_2019_H_WT",
+          "name": "Pabbaraju 2019 - gène H - sauvage présomptif",
+          "file": "measles_vaccine/Pabbaraju_2019_H_WT/data.json"
+        },
+        {
+          "id": "Pabbaraju_2019_H_Schwarz_Moraten",
+          "name": "Pabbaraju 2019 - gène H - Schwarz/Moraten",
+          "file": "measles_vaccine/Pabbaraju_2019_H_Schwarz_Moraten/data.json"
+        },
+        {
+          "id": "Pabbaraju_2019_L",
+          "name": "Pabbaraju 2019 - gène L",
+          "file": "measles_vaccine/Pabbaraju_2019_L/data.json"
+        }
+      ],
+      "last_updated": "2026-12-11",
+      "source_id": "measles"
     }
   ]
 }

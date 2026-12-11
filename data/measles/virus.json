@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "measles",
+  "name": "Rougeole",
+  "reference_id": "AB016162",
+  "taxid": 11234,
+  "last_updated": "2026-12-11",
+  "reference_metadata": {
+    "accession": "AB016162.1",
+    "refseq": "NC_001498.1",
+    "sha256": "ab053e894fc2915f69f7cbd4857f4266f55627d3849fd71b4a33365308e91275",
+    "regions": [
+      {"id": "N450", "name": "N-450", "start": 1233, "end": 1682}
+    ],
+    "origin": "non_vaccinal_documente",
+    "strain": "Ichinose-B95a"
+  },
+  "views": [
+    {
+      "id": "measles",
+      "name": "Rougeole",
+      "origins": [
+        "non_vaccinal_documente",
+        "origine_a_verifier"
+      ]
+    },
+    {
+      "id": "measles_vaccine",
+      "name": "Rougeole vaccinale",
+      "origins": [
+        "vaccinal"
+      ]
+    }
+  ]
+}
