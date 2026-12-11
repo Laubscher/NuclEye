@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "Pabbaraju_2019_H_Schwarz_Moraten",
+  "name": "Pabbaraju 2019 - gène H - Schwarz/Moraten",
+  "citation": {
+    "label": "Pabbaraju et al., Journal of Clinical Microbiology (2019)",
+    "url": "https://doi.org/10.1128/JCM.01828-18"
+  },
+  "oligos": {
+    "F": {
+      "name": "Measles_H_314For",
+      "alignment_id": "Measles_H_314For",
+      "strand": "+"
+    },
+    "P": {
+      "name": "Measles_H_LNAvac_Cy5",
+      "alignment_id": "Measles_H_LNAvac_Cy5",
+      "strand": "+"
+    },
+    "R": {
+      "name": "Measles_H_414Rev",
+      "alignment_id": "Measles_H_414Rev",
+      "strand": "-"
+    }
+  }
+}
