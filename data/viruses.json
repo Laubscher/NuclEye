@@ -64,7 +64,7 @@
           "file": "measles/Pabbaraju_2019_L/data.json"
         }
       ],
-      "last_updated": "2026-12-11T17:21:15+00:00"
+      "last_updated": "2026-12-11T17:54:41+00:00"
     },
     {
       "id": "measles_vaccine",
@@ -108,7 +108,7 @@
           "file": "measles_vaccine/Pabbaraju_2019_L/data.json"
         }
       ],
-      "last_updated": "2026-12-11T17:21:15+00:00",
+      "last_updated": "2026-12-11T17:54:41+00:00",
       "source_id": "measles"
     }
   ]

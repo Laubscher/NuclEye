@@ -1,0 +1,6941 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "accession": "QB443366.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:31+00:00"
+    },
+    {
+      "accession": "QB443364.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:31+00:00"
+    },
+    {
+      "accession": "QB443363.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:31+00:00"
+    },
+    {
+      "accession": "QB443362.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:31+00:00"
+    },
+    {
+      "accession": "QB443361.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:31+00:00"
+    },
+    {
+      "accession": "QB434697.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:31+00:00"
+    },
+    {
+      "accession": "OZ587522.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587521.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587520.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587519.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587518.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587517.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587516.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587515.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587514.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587513.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587512.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587511.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587510.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587509.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587508.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587507.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587506.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587505.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587504.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587503.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587502.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587501.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587500.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587499.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587498.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587497.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587496.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587495.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587494.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587493.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587492.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587491.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587490.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587489.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587488.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587487.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587486.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587485.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587484.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587483.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587482.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587481.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587480.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587479.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587478.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587477.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587476.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587475.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587474.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587473.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:32+00:00"
+    },
+    {
+      "accession": "OZ587472.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587471.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587470.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587469.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587468.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587467.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587466.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587465.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587464.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587463.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587462.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587461.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587460.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587459.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587458.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587457.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587456.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587455.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587454.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587453.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587452.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587451.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:33+00:00"
+    },
+    {
+      "accession": "OZ587450.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:34+00:00"
+    },
+    {
+      "accession": "OZ587449.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:34+00:00"
+    },
+    {
+      "accession": "OZ587448.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:34+00:00"
+    },
+    {
+      "accession": "OZ587447.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:34+00:00"
+    },
+    {
+      "accession": "OZ587446.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:34+00:00"
+    },
+    {
+      "accession": "OZ587445.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:34+00:00"
+    },
+    {
+      "accession": "OZ587444.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:34+00:00"
+    },
+    {
+      "accession": "OZ587443.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:34+00:00"
+    },
+    {
+      "accession": "OZ587442.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:34+00:00"
+    },
+    {
+      "accession": "OZ587441.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:34+00:00"
+    },
+    {
+      "accession": "OZ587440.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:34+00:00"
+    },
+    {
+      "accession": "OZ587439.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:34+00:00"
+    },
+    {
+      "accession": "QB328324.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB328323.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB328322.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB328321.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB328320.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB328319.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB328317.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB328316.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB328315.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB328314.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB328313.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB328312.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB328311.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB276525.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:38+00:00"
+    },
+    {
+      "accession": "QB184527.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB184526.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB178467.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB178466.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB178465.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB178464.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB178463.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB178462.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB178461.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB178460.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478319.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478318.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478317.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478316.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478315.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478314.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478313.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478312.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478311.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478310.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478309.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478308.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478307.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478306.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478305.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478304.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478303.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478302.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478301.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478300.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478299.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478298.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478297.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478296.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478295.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478294.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478293.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478292.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478291.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478290.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478289.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478288.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478287.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478286.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478285.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478284.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478283.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478282.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "OZ478281.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB134805.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB134804.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB134803.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB134802.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB134800.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "QB134799.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252690.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252678.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252672.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252639.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252694.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252693.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252692.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252691.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252689.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252688.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252687.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252686.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252685.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252684.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252683.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252681.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252680.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252679.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252677.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252676.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252675.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252674.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252673.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252671.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252670.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252669.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252668.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252667.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:47:46+00:00"
+    },
+    {
+      "accession": "PZ252666.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252665.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252664.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252663.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252662.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252661.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252660.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252659.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252658.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252657.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252656.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252655.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252654.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252653.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252652.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252651.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252650.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252649.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252648.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252647.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252646.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252645.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252644.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252643.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252642.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252641.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252640.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252635.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252633.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252627.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252626.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252625.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252623.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252622.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252619.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252617.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252615.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252613.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252612.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252611.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252610.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252609.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252607.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252606.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252604.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252598.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252597.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252591.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252590.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252584.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252581.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252579.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252569.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:00+00:00"
+    },
+    {
+      "accession": "PZ252564.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:04+00:00"
+    },
+    {
+      "accession": "PZ252563.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:04+00:00"
+    },
+    {
+      "accession": "PZ252562.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:04+00:00"
+    },
+    {
+      "accession": "QX792124.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-11T16:48:04+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "QB113775.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:04+00:00"
+    },
+    {
+      "accession": "QB113774.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:04+00:00"
+    },
+    {
+      "accession": "QB113771.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:04+00:00"
+    },
+    {
+      "accession": "QB113769.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:04+00:00"
+    },
+    {
+      "accession": "QB113768.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:04+00:00"
+    },
+    {
+      "accession": "PZ933917.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:05+00:00"
+    },
+    {
+      "accession": "PZ933912.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:05+00:00"
+    },
+    {
+      "accession": "PZ933911.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:05+00:00"
+    },
+    {
+      "accession": "PZ933908.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:05+00:00"
+    },
+    {
+      "accession": "PZ933904.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:05+00:00"
+    },
+    {
+      "accession": "PZ933903.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:05+00:00"
+    },
+    {
+      "accession": "PZ933901.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:05+00:00"
+    },
+    {
+      "accession": "PZ933900.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:05+00:00"
+    },
+    {
+      "accession": "PZ933894.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:05+00:00"
+    },
+    {
+      "accession": "PZ933893.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ933891.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ933889.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ933887.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ933883.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ933882.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ933881.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988158.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988154.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988152.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988151.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988147.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988146.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988144.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988140.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988137.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988136.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988133.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988126.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988125.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988124.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PZ988123.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:07+00:00"
+    },
+    {
+      "accession": "PX475941.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:11+00:00"
+    },
+    {
+      "accession": "PX475938.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:11+00:00"
+    },
+    {
+      "accession": "PX475935.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:11+00:00"
+    },
+    {
+      "accession": "PX475920.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:11+00:00"
+    },
+    {
+      "accession": "PX475917.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:11+00:00"
+    },
+    {
+      "accession": "PX475901.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475900.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475899.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475897.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475894.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475893.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475890.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475887.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475883.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475882.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475881.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475880.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475879.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475878.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475877.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475876.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475865.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475864.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475863.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475862.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475861.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PX475860.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "QB035549.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "QB035546.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "QB035543.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "QB035542.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "QB035518.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "QB035517.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "QB035516.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "QB048606.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "QB048603.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "QB048602.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "QW279095.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-11T16:48:16+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "QW279093.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-11T16:48:16+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "PZ938626.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:16+00:00"
+    },
+    {
+      "accession": "PZ938625.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ938624.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ938623.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ938622.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ839409.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ839408.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ839407.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ839403.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ966762.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ966760.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ966759.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ439917.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ226079.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ906578.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ906573.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ906570.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ906568.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ906560.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ906559.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ906548.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ906539.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ906533.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ906529.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ891935.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ891934.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ891933.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:18+00:00"
+    },
+    {
+      "accession": "PZ891925.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ862854.1",
+      "reason": "hote_de_laboratoire",
+      "recorded_at": "2026-12-11T16:48:21+00:00",
+      "term": "Vero/hSLAM"
+    },
+    {
+      "accession": "PZ862853.1",
+      "reason": "hote_de_laboratoire",
+      "recorded_at": "2026-12-11T16:48:21+00:00",
+      "term": "hiPSC derived-neurons"
+    },
+    {
+      "accession": "PZ906587.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ906564.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ906538.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ906537.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ906523.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ906522.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ906519.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ906514.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ906507.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ906506.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ934378.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ934377.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ894899.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ886083.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ886082.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:21+00:00"
+    },
+    {
+      "accession": "PZ886081.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886080.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886079.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886078.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886077.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886076.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886075.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886074.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886073.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886072.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886071.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886070.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886068.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886067.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886065.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ886064.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PW083848.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-11T16:48:22+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "PZ830756.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830755.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830753.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830752.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830751.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830750.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830749.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830748.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830747.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830746.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830745.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830744.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830743.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830742.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830741.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830740.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830738.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830737.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830736.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830735.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830734.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830733.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830732.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830731.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830730.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830729.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830728.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830727.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830726.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830725.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830724.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830723.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830722.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830721.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830720.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830719.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830718.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ830717.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ764142.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:22+00:00"
+    },
+    {
+      "accession": "PZ706658.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ706657.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ706656.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ706655.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ706654.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ706653.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ706652.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ706651.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ662018.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ662017.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ662016.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "QT705225.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-11T16:48:24+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "PZ618393.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ562648.1",
+      "reason": "hote_de_laboratoire",
+      "recorded_at": "2026-12-11T16:48:24+00:00",
+      "term": "Vero cells"
+    },
+    {
+      "accession": "PZ569392.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569391.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569388.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569387.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569386.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569385.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569384.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569381.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569380.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569379.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569378.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569377.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569375.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569374.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569373.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569372.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569371.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569370.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "PZ569369.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484471.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484470.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484469.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484468.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484467.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484466.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484465.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484464.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484462.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484461.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484460.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484459.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484458.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484457.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484456.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:24+00:00"
+    },
+    {
+      "accession": "OZ484455.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "OZ484454.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322908.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322907.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322906.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322905.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322904.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322903.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322902.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322901.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322900.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322899.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322898.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322897.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322896.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322895.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322894.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322893.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322892.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ322891.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ463331.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ463329.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "QS368918.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-11T16:48:25+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "QS378543.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-11T16:48:25+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "QQ491957.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-11T16:48:25+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "QP598568.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-11T16:48:25+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "QP598567.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-11T16:48:25+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "QP747188.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-11T16:48:25+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "QP910492.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-11T16:48:25+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "QP744842.1",
+      "reason": "division_exclue",
+      "recorded_at": "2026-12-11T16:48:25+00:00",
+      "term": "PAT"
+    },
+    {
+      "accession": "PZ440300.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ440299.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ440298.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ440297.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ440296.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ440295.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ440294.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ440293.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439985.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439983.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439981.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439978.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439967.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439966.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439961.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439956.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439944.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439943.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439930.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439923.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439922.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:25+00:00"
+    },
+    {
+      "accession": "PZ439905.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439904.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439882.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439881.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439880.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439878.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439874.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439870.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439861.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439856.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439852.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439850.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439847.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439844.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439811.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439806.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439802.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:27+00:00"
+    },
+    {
+      "accession": "PZ439791.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:28+00:00"
+    },
+    {
+      "accession": "PZ439790.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:28+00:00"
+    },
+    {
+      "accession": "PZ439778.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:28+00:00"
+    },
+    {
+      "accession": "PV659763.1",
+      "reason": "sequence_trop_courte",
+      "recorded_at": "2026-12-11T16:48:28+00:00"
+    },
+    {
+      "accession": "PZ390166.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:32+00:00"
+    },
+    {
+      "accession": "PZ390165.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:32+00:00"
+    },
+    {
+      "accession": "PZ390164.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:32+00:00"
+    },
+    {
+      "accession": "PZ390163.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:32+00:00"
+    },
+    {
+      "accession": "PZ390162.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:32+00:00"
+    },
+    {
+      "accession": "PZ390161.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:32+00:00"
+    },
+    {
+      "accession": "PZ390160.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:32+00:00"
+    },
+    {
+      "accession": "PZ390159.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:32+00:00"
+    },
+    {
+      "accession": "PZ390132.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:32+00:00"
+    },
+    {
+      "accession": "PZ390129.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:32+00:00"
+    },
+    {
+      "accession": "PZ390128.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:32+00:00"
+    },
+    {
+      "accession": "PZ390127.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:32+00:00"
+    },
+    {
+      "accession": "PZ390126.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:32+00:00"
+    },
+    {
+      "accession": "PZ339717.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339716.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339715.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339714.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339713.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339712.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339710.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339709.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339708.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339707.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339706.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339705.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339704.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339703.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339702.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339701.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ339700.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:33+00:00"
+    },
+    {
+      "accession": "PZ319234.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:34+00:00"
+    },
+    {
+      "accession": "PZ319233.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:34+00:00"
+    },
+    {
+      "accession": "PZ319232.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:34+00:00"
+    },
+    {
+      "accession": "PZ319231.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:34+00:00"
+    },
+    {
+      "accession": "PZ319230.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:34+00:00"
+    },
+    {
+      "accession": "PZ319229.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:34+00:00"
+    },
+    {
+      "accession": "PZ319228.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:34+00:00"
+    },
+    {
+      "accession": "PZ319227.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:34+00:00"
+    },
+    {
+      "accession": "PZ319226.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319225.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319224.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319223.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319221.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319220.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319219.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319218.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319217.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319216.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319215.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319214.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319213.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319212.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319211.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319210.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319209.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ319208.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285136.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285134.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285133.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285132.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285129.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285128.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285127.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285126.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285125.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285123.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285122.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285121.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285120.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ285119.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ210146.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ280679.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ280678.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ252750.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ252748.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ252747.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ252744.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ252743.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ252740.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ252738.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ252735.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ252733.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ252731.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ252730.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ259696.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226189.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226188.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226187.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226185.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226183.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226182.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226181.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226180.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226179.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226178.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226176.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226174.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226173.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226172.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226171.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:36+00:00"
+    },
+    {
+      "accession": "PZ226167.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226166.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226163.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226162.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226161.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226160.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226159.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226158.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226157.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226156.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226155.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226154.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226153.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226152.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226110.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226107.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226105.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226102.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226098.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226091.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226075.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226045.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226037.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226034.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226033.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226031.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226026.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:38+00:00"
+    },
+    {
+      "accession": "PZ226021.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ226015.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ226014.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ226004.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ225992.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168482.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168481.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168480.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168479.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168478.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168477.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168476.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168475.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168474.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168473.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168472.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168471.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168470.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168469.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168468.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168467.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168466.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168465.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168464.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168463.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168462.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168461.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ168460.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ188362.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ188361.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ188360.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ188359.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ188358.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ188356.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ188355.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ188353.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ188351.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ188350.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ188349.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161232.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161229.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161228.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161227.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161226.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161225.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161224.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161223.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161222.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161221.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161220.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161219.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161218.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161217.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161216.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:39+00:00"
+    },
+    {
+      "accession": "PZ161215.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ158357.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129799.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129797.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129796.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129795.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129794.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129793.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129792.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129791.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129790.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129789.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129788.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129787.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129786.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129785.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129784.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129783.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129782.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129781.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129780.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129779.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129778.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129777.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129776.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129775.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129774.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129773.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129772.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129771.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129770.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129769.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129768.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129767.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129766.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129765.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129764.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129763.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129762.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129761.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129760.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129759.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129758.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129757.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129756.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129755.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129754.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129753.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129752.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129751.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129750.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129749.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129748.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129747.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129746.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129745.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129744.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129743.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129742.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129741.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129740.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129739.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129738.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129737.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129736.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129735.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129734.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129732.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129731.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129730.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129729.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129728.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129727.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129726.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129725.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129724.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129723.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129722.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129721.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129720.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129719.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129718.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129717.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129716.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129715.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129714.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129713.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129712.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129711.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129710.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129709.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:48+00:00"
+    },
+    {
+      "accession": "PZ129708.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129707.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129706.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129705.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129704.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129703.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129702.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129701.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129700.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129698.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129697.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129696.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129695.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129694.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129693.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129692.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129691.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129690.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129689.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129688.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129687.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129686.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129685.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129684.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129683.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129682.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129681.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129680.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129679.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129678.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129677.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129676.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129675.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129674.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129673.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129672.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129671.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129670.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129669.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129668.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129667.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129666.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ129665.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "OZ432509.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "OZ432508.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "OZ432507.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "OZ432506.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "OZ432505.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "OZ432503.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "OZ432502.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "OZ432501.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "OZ432500.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "OZ432499.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043940.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043939.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043938.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043937.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043936.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043935.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043934.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043933.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043931.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043930.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043928.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043927.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043926.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043925.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043924.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043923.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043922.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043921.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043920.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043919.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043918.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043917.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043916.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:53+00:00"
+    },
+    {
+      "accession": "PZ043915.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043914.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043913.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043912.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043911.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043909.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043908.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043907.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043906.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043905.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043904.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043903.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043902.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043901.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043900.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043899.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043898.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043897.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043896.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043895.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043894.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ043893.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930081.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930078.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930075.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930074.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930072.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930071.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930068.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930067.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930064.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930062.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930061.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930059.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930058.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930056.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930055.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930054.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930053.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930052.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930051.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930050.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930049.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930048.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930047.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930046.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930044.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930043.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930041.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930039.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930038.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930037.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930036.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930033.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930028.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930025.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930024.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930023.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930022.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930021.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX930018.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX979540.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX979538.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PX979537.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:57+00:00"
+    },
+    {
+      "accession": "PZ017003.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:48:58+00:00"
+    },
+    {
+      "accession": "PZ023811.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023810.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023809.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023808.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023807.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023806.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023805.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023804.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023803.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023802.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023801.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023800.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023799.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023798.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023797.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023796.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023795.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023794.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023793.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023792.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023791.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023790.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023789.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023788.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023787.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023786.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023785.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023784.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023783.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023782.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023781.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023780.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023778.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023777.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023776.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023775.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023774.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023773.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023772.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023771.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023770.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023769.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023768.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023767.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023766.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023765.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023764.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023763.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023762.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023761.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023760.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023759.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023758.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023757.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023756.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023755.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023754.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023753.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023752.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023751.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023750.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023749.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023748.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023747.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:14+00:00"
+    },
+    {
+      "accession": "PZ023746.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023745.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023744.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023743.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023742.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023741.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023740.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023739.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023738.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023737.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023736.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023735.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023734.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023733.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023732.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023731.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023730.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023729.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023728.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023727.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023726.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023725.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023723.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023722.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023721.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023720.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023719.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023718.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023717.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023716.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023715.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023714.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023713.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023711.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023710.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023709.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023708.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023707.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023706.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023705.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023704.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023703.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023702.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023701.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023700.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023699.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PZ023698.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982823.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982822.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982820.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982819.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982816.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982815.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982814.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982813.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982812.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982811.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982810.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982809.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982808.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982807.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982806.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982805.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982804.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982803.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982802.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982801.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982800.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982799.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982798.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982797.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982795.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982794.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982793.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982792.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982791.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982790.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982789.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982788.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982787.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982786.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982785.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982784.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982783.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982782.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982781.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982780.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982779.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982778.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982777.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982776.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982775.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982774.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982773.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:24+00:00"
+    },
+    {
+      "accession": "PX982772.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982771.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982770.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982769.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982768.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982767.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982766.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982765.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982764.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982763.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982762.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982761.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982760.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982759.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982758.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982757.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982756.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982755.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982752.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982751.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982750.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982749.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982748.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982747.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982746.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982745.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982744.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982743.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982741.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982740.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982739.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982738.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982737.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982736.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982735.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982734.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982733.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982732.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX982731.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932164.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932162.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932160.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932159.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932155.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932152.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932151.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932150.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932149.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932148.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932147.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932146.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932145.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932144.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932143.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932142.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932141.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932140.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932139.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932138.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932137.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932136.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932135.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932134.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932133.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932132.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932131.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932130.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932129.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932128.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932127.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932126.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932124.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932123.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932122.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932121.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932120.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932119.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932118.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932117.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932116.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932115.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932114.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932113.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932111.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:30+00:00"
+    },
+    {
+      "accession": "PX932110.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932109.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932107.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932106.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932105.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932104.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932103.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932102.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932101.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932100.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932099.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932098.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932097.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932096.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932095.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932094.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932093.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932092.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932091.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932090.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932089.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932088.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932087.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932086.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932085.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932084.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932083.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932082.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932081.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932080.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932079.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932078.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932077.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932076.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932075.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932074.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932073.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932072.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932071.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932070.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932069.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932068.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932067.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932066.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932065.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932064.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932063.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932062.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932061.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932060.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932059.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932058.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932057.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932056.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932055.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932054.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932053.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX932052.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX770036.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX770033.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX770032.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX770029.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX770027.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX770022.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX770020.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX770018.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX711584.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX711582.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX711580.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX711577.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX711576.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX711575.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX711574.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX711573.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:34+00:00"
+    },
+    {
+      "accession": "PX674042.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674041.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674040.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674039.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674038.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674037.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674036.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674035.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674034.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674033.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674032.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674031.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674030.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674029.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674028.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674027.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674026.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674025.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674024.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674023.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674022.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674021.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674020.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX674019.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX653439.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX653437.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX653436.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX653435.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX653434.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX606932.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX606931.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX606929.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX606925.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX606921.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX606920.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX606919.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX606917.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:49:56+00:00"
+    },
+    {
+      "accession": "PX614751.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PX614748.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PX614724.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PX614710.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PX614707.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PX614706.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PX614705.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PX614704.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PX614703.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PX614702.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PX614701.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PX614700.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PV870511.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PV870510.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PV870509.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PV870508.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PV870507.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PV870506.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:02+00:00"
+    },
+    {
+      "accession": "PV870505.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870504.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870503.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870500.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870499.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870497.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870496.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870495.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870489.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870488.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870486.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870485.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870484.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870481.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870479.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870478.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870477.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870476.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870475.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870474.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870473.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870472.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870469.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870465.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870464.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870463.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870462.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870460.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870459.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870458.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870456.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870453.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870450.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870449.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870448.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870447.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870446.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870445.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870443.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870441.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870439.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870425.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870424.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870423.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870422.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870421.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870420.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870419.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870418.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870417.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870416.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870412.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870411.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870410.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870409.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870407.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870406.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:10+00:00"
+    },
+    {
+      "accession": "PV870402.1",
+      "reason": "serie_de_N_trop_longue",
+      "recorded_at": "2026-12-11T16:50:15+00:00"
+    },
+    {
+      "accession": "PV870401.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:15+00:00"
+    },
+    {
+      "accession": "PV870400.1",
+      "reason": "trop_de_N",
+      "recorded_at": "2026-12-11T16:50:15+00:00"
+    }
+  ]
+}

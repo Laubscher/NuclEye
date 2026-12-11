@@ -27,6 +27,7 @@ import uuid
 import xml.etree.ElementTree as ET
 
 from update_data import DNA, DataError, describe_reference, read_fasta, read_json, read_metadata, require, unverified_status
+from update_data import reference_map, reverse_complement, sequence_bounds
 
 BASE_URL = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/'
 ACCESSION = re.compile(r'[A-Za-z][A-Za-z0-9_]*[0-9](?:\.[0-9]+)?\Z')
@@ -572,6 +573,43 @@ def configuration(folder, args, virus):
     return config
 
 
+def full_n450_ids(virus, reference, fragments, config, aligner):
+    """Identify raw 450-nt fragments whose aligned ends match the annotated N450."""
+    if virus.get('id') != 'measles':
+        return set()
+    candidates = {key: seq for key, seq in fragments.items() if len(seq) == 450}
+    if not candidates:
+        return set()
+    regions = virus.get('reference_metadata', {}).get('regions', [])
+    region = next((item for item in regions if item.get('id') == 'N450'), None)
+    require(region is not None, 'Région N450 absente des métadonnées de la référence rougeole.')
+    start, end = region['start'], region['end']
+    require(1 <= start <= end <= len(reference) and end - start + 1 == 450,
+            'Bornes N450 invalides pour la référence rougeole.')
+
+    # Identical GenBank fragments need only one placement, regardless of accession.
+    representative = {seq: key for key, seq in candidates.items()}
+    unique = {key: seq for seq, key in representative.items()}
+    ref_id = virus['reference_id']
+    require(ref_id not in candidates, 'La référence ne peut pas être un fragment candidat.')
+    aligned, orientations = aligner({ref_id: reference}, unique, ref_id,
+                                   {**config, 'alignment_mode': 'addfragments'})
+    aligned_ref = aligned[ref_id]
+    require(aligned_ref.replace('-', '') == reference, 'La référence du placement N450 a été modifiée.')
+    positions = {pos: i for i, pos in enumerate(reference_map(aligned_ref)) if pos is not None}
+    expected = (positions[start], positions[end])
+    matching = set()
+    for key, raw in unique.items():
+        sequence = aligned[key]
+        require(orientations.get(key) in ('+', '-') and len(sequence) == len(aligned_ref),
+                f'{key}: placement N450 invalide.')
+        oriented = raw if orientations[key] == '+' else reverse_complement(raw)
+        require(sequence.replace('-', '') == oriented, f'{key}: le placement N450 a modifié le fragment.')
+        if sequence_bounds(sequence) == expected:
+            matching.add(raw)
+    return {key for key, seq in candidates.items() if seq in matching}
+
+
 def update(folder, config, start, end, *, dry_run=False, client=None, aligner=add_to_alignment):
     expected = {name: (folder / name).read_bytes() if (folder / name).exists() else None
                 for name in MUTABLE | {'reference.fasta', 'virus.json', 'genbank.json'}}
@@ -590,6 +628,7 @@ def update(folder, config, start, end, *, dry_run=False, client=None, aligner=ad
               'qc': {key: config[key] for key in ('min_length','max_length','trim_ends','max_n_fraction','max_n_run',
                        'max_ambiguous_fraction','exclude_unverified','exclude_lab_host','excluded_divisions','excluded_terms')},
               'alignment_mode': config['alignment_mode'], 'skipped_aliases': []}
+    eligible = {}
     for record in client.records(candidates):
         acc = record['accession']
         aliases = {base_accession(a) for a in record['aliases']}
@@ -603,14 +642,22 @@ def update(folder, config, start, end, *, dry_run=False, client=None, aligner=ad
             rejection = {'reason': 'sequence_absente' if not original else 'alphabet_non_iupac'}
         if not rejection and config['max_n_fraction'] is not None and original.count('N') / len(original) > config['max_n_fraction']:
             rejection = {'reason': 'trop_de_N'}
-        trim = config['trim_ends']
-        retained = original[trim:-trim] if trim else original
-        processed_record = {**record, 'sequence': retained, 'original_length': len(original)}
-        if not rejection:
-            reason = quality_reason(processed_record, config) if retained else 'sequence_trop_courte_apres_decoupe'
-            rejection = {'reason': reason} if reason else None
         if rejection:
             rejected.append({'accession': acc, **rejection, 'recorded_at': now()})
+        else:
+            eligible[acc] = record
+    full = set()
+    if virus.get('id') == 'measles' and config['trim_ends']:
+        fragments = {acc: record['sequence'] for acc, record in eligible.items() if len(record['sequence']) == 450}
+        full = full_n450_ids(virus, alignment[virus['reference_id']].replace('-', ''), fragments, config, aligner)
+    for acc, record in eligible.items():
+        original = record['sequence']
+        trim = 0 if acc in full else config['trim_ends']
+        retained = original[trim:-trim] if trim else original
+        processed_record = {**record, 'sequence': retained, 'original_length': len(original)}
+        reason = quality_reason(processed_record, config) if retained else 'sequence_trop_courte_apres_decoupe'
+        if reason:
+            rejected.append({'accession': acc, 'reason': reason, 'recorded_at': now()})
         else:
             accepted[acc] = retained
             originals[acc] = original
@@ -626,6 +673,9 @@ def update(folder, config, start, end, *, dry_run=False, client=None, aligner=ad
             metadata_row['sequence_processing'] = {'trim_left': trim, 'trim_right': trim,
                 'original_length': len(original), 'retained_length': len(retained)}
             new_metadata.append(metadata_row)
+    del eligible
+    if full:
+        report['complete_n450_untrimmed'] = sorted(full.intersection(accepted))
     report.update(accepted=list(accepted), rejected=rejected, finished_at=now(), dry_run=dry_run)
     if dry_run:
         print(json.dumps(report, ensure_ascii=False, indent=2))
@@ -667,7 +717,7 @@ def main():
     period.add_argument('--lookback-months', type=int)
     parser.add_argument('--threads', type=int)
     parser.add_argument('--check', action='store_true', help='Valider uniquement les fichiers et la configuration, sans réseau')
-    parser.add_argument('--dry-run', action='store_true', help='Rechercher, télécharger et contrôler, sans aligner ni modifier les données')
+    parser.add_argument('--dry-run', action='store_true', help='Simuler sans modifier les données ; les candidats N450 sont placés sur la référence pour contrôler leurs bornes')
     args = parser.parse_args()
     try:
         folder = args.virus_dir.resolve()
