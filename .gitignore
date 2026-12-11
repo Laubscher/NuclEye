@@ -2,3 +2,5 @@
 .idea/
 /data/chikungunya/.genbank-backups/
 /data/chikungunya/genbank_raw.fasta
+/data/measles/alignment.fasta
+/data/chikungunya/alignment.fasta
