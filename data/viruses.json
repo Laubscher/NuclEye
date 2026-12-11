@@ -49,14 +49,14 @@
           "file": "measles/MeVA_Roy_2017/data.json"
         },
         {
-          "id": "Pabbaraju_2019_H_WT",
-          "name": "Pabbaraju 2019 - gène H - sauvage présomptif",
-          "file": "measles/Pabbaraju_2019_H_WT/data.json"
-        },
-        {
           "id": "Pabbaraju_2019_H_Schwarz_Moraten",
           "name": "Pabbaraju 2019 - gène H - Schwarz/Moraten",
           "file": "measles/Pabbaraju_2019_H_Schwarz_Moraten/data.json"
+        },
+        {
+          "id": "Pabbaraju_2019_H_WT",
+          "name": "Pabbaraju 2019 - gène H - sauvage présomptif",
+          "file": "measles/Pabbaraju_2019_H_WT/data.json"
         },
         {
           "id": "Pabbaraju_2019_L",
@@ -93,14 +93,14 @@
           "file": "measles_vaccine/MeVA_Roy_2017/data.json"
         },
         {
-          "id": "Pabbaraju_2019_H_WT",
-          "name": "Pabbaraju 2019 - gène H - sauvage présomptif",
-          "file": "measles_vaccine/Pabbaraju_2019_H_WT/data.json"
-        },
-        {
           "id": "Pabbaraju_2019_H_Schwarz_Moraten",
           "name": "Pabbaraju 2019 - gène H - Schwarz/Moraten",
           "file": "measles_vaccine/Pabbaraju_2019_H_Schwarz_Moraten/data.json"
+        },
+        {
+          "id": "Pabbaraju_2019_H_WT",
+          "name": "Pabbaraju 2019 - gène H - sauvage présomptif",
+          "file": "measles_vaccine/Pabbaraju_2019_H_WT/data.json"
         },
         {
           "id": "Pabbaraju_2019_L",
