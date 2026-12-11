@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "MeVA_Roy_2017",
+  "name": "MeVA - Roy 2017 (génotype A)",
+  "citation": {
+    "label": "Roy et al., Journal of Clinical Microbiology (2017)",
+    "url": "https://doi.org/10.1128/JCM.01879-16"
+  },
+  "oligos": {
+    "F": {
+      "name": "MeVAF",
+      "alignment_id": "MeVAF",
+      "strand": "+"
+    },
+    "R": {
+      "name": "MeVAR",
+      "alignment_id": "MeVAR",
+      "strand": "-"
+    },
+    "P": {
+      "name": "MeVA-probe",
+      "alignment_id": "MeVA-probe",
+      "strand": "+"
+    }
+  }
+}

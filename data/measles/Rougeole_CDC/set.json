@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "Rougeole_CDC",
+  "name": "Rougeole CDC",
+  "citation": {
+    "label": "CDC - Measles N gene rRT-PCR (2020)",
+    "url": "https://www.technet-21.org/media/com_resources/trl/7484/multi_upload/MeaslesReal-timeRT-PCR.pdf"
+  },
+  "oligos": {
+    "F": {
+      "name": "MVN1139F",
+      "alignment_id": "MVN1139F",
+      "strand": "+"
+    },
+    "R": {
+      "name": "MVN1213R",
+      "alignment_id": "MVN1213R",
+      "strand": "-"
+    },
+    "P": {
+      "name": "MVN1163P",
+      "alignment_id": "MVN1163P",
+      "strand": "+"
+    }
+  }
+}

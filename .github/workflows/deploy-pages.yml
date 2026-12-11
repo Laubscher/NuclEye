@@ -42,7 +42,7 @@ jobs:
             [[ -f "$source" ]] || { echo "Missing site data file: $source" >&2; exit 1; }
             mkdir -p "_site/$(dirname "$source")"
             cp "$source" "_site/$source"
-          done < <(jq -r '.viruses[]?.sets[]?.file // empty' data/viruses.json)
+          done < <(jq -r '.viruses[] | (.sets[]?.file, .sequence_inventory) | select(type == "string")' data/viruses.json)
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4

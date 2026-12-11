@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "Pabbaraju_2019_L",
+  "name": "Pabbaraju 2019 - gène L",
+  "citation": {
+    "label": "Pabbaraju et al. (2019) - Tableau 1, détection du virus de la rougeole (gène L)",
+    "url": "https://doi.org/10.1128/JCM.01828-18"
+  },
+  "oligos": {
+    "F": {
+      "name": "Measles_L_For",
+      "alignment_id": "Measles_L_For",
+      "strand": "+"
+    },
+    "P": {
+      "name": "Measles_L_FAM_MGB",
+      "alignment_id": "Measles_L_FAM_MGB",
+      "strand": "+"
+    },
+    "R": {
+      "name": "Measles_L_Rev",
+      "alignment_id": "Measles_L_Rev",
+      "strand": "-"
+    }
+  }
+}

@@ -52,11 +52,27 @@
     #primer-viewer .ps-metric .ps-value{display:block;font-size:28px;line-height:1.3;font-weight:650;font-variant-numeric:tabular-nums;letter-spacing:-.7px;margin:0}
     #primer-viewer .ps-panel{background:var(--ps-panel);border:1px solid var(--ps-line);border-radius:9px;padding:18px;min-width:0}
     #primer-viewer .ps-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+    #primer-viewer .ps-coordinate-control{flex-direction:row;align-items:center;gap:8px}
+    #primer-viewer .ps-coordinate-control select{width:auto}
+    #primer-viewer #ps-coordinate-key{margin-bottom:12px}
+    #primer-viewer #ps-qc-chart{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:6px}
+    #primer-viewer #ps-qc-chart li{text-align:center;min-width:0;font-size:12px;font-variant-numeric:tabular-nums}
+    #primer-viewer #ps-qc-oligos{display:flex;flex-wrap:wrap;gap:8px 26px;margin:12px 0}
+    #primer-viewer #ps-qc-oligos dt{font-size:12px;color:var(--ps-muted)}
+    #primer-viewer #ps-qc-oligos dd{font:14px ui-monospace,monospace;margin:3px 0}
+    #primer-viewer #ps-qc-chart .ps-column{margin-bottom:4px}
+    #primer-viewer #ps-qc-chart small{display:block;color:var(--ps-muted);overflow-wrap:anywhere}
+    #primer-viewer #ps-qc-chart .ps-unmeasured{background:repeating-linear-gradient(135deg,transparent 0 4px,var(--ps-line) 4px 6px)}
     #primer-viewer .ps-tabs{display:flex;gap:5px;flex-wrap:wrap}
     #primer-viewer .ps-bases{display:grid;grid-template-columns:repeat(var(--ps-length,20),minmax(25px,1fr));gap:3px}
     #primer-viewer .ps-pos{padding:0!important;border:0!important;background:transparent!important;color:var(--ps-ink)!important;min-width:0;display:grid;justify-items:stretch;gap:4px;border-radius:3px!important}
     #primer-viewer .ps-column{height:58px;background:var(--ps-n);display:flex;align-items:end;border-radius:3px;overflow:hidden}
-    #primer-viewer .ps-bar{width:100%;background:var(--ps-orange);min-height:0}
+    #primer-viewer .ps-bar{display:none}
+    #primer-viewer .ps-bar.observed{display:block;flex:1 1 0;min-height:1px;background:var(--ps-orange)}
+    #primer-viewer .ps-bar.del,#primer-viewer .ps-dot.del{background:var(--ps-teal)}
+    #primer-viewer .ps-bar.ins,#primer-viewer .ps-dot.ins{background:light-dark(#7054ad,#bcabf2)}
+    #primer-viewer .ps-pos .ps-base{position:relative}
+    #primer-viewer .ps-ins-mark{position:absolute;right:0;top:-3px;font:600 11px/1 system-ui;color:light-dark(#7054ad,#bcabf2)}
     #primer-viewer .ps-pos[aria-pressed=true] .ps-column{outline:2px solid var(--ps-ink);outline-offset:-2px}
     #primer-viewer .ps-base{background:transparent;color:var(--ps-ink);border-radius:3px;text-align:center;font:600 14px/27px ui-monospace,monospace}
     #primer-viewer .ps-pos.has-mm .ps-base{text-decoration:underline;text-decoration-color:var(--ps-orange);text-underline-offset:4px}
@@ -83,6 +99,8 @@
     #primer-viewer .ps-seq span.del{text-decoration:underline dotted;text-underline-offset:3px}
     #primer-viewer [data-site]:focus-visible{outline:2px solid var(--ps-teal);outline-offset:2px}
     #primer-viewer .ps-right{text-align:right;font-variant-numeric:tabular-nums}
+    #primer-viewer .ps-table-sort{padding:0;border:0;background:transparent;color:inherit;text-align:inherit}
+    #primer-viewer .ps-table-sort:hover{text-decoration:underline}
     #primer-viewer .ps-table-filter{display:flex;align-items:center;flex-direction:row;gap:7px}
     #primer-viewer input{accent-color:var(--ps-teal)}
     #primer-viewer .ps-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--ps-muted)}
@@ -99,7 +117,7 @@
 
     html{color-scheme:light dark;background:light-dark(#eef2f5,#10171f)}
     body{margin:0;padding:28px 18px}
-    #primer-viewer{max-width:1320px;margin:0 auto}
+    #primer-viewer{max-width:1800px;margin:0 auto}
     #primer-viewer [hidden]{display:none!important}
     #primer-viewer .ps-logo{width:88px;height:55px;object-fit:contain;background:#fff;border-radius:7px}
     #primer-viewer .ps-wordmark{font-size:29px;font-weight:650;letter-spacing:-1px}
@@ -130,6 +148,16 @@
     #primer-viewer .ps-error{padding:14px;background:var(--ps-orange-bg);color:var(--ps-orange);border-radius:7px}
     #primer-viewer .ps-detail dl{grid-template-columns:150px 1fr}
     #primer-viewer .ps-seq{font-size:12px}
+    #primer-viewer .ps-alignments .ps-scroll{container-type:inline-size}
+    #primer-viewer .ps-alignments :is(th,td){padding-inline:clamp(4px,.55cqi,10px)}
+    #primer-viewer .ps-alignments :is(th,td):first-child{padding-left:0}
+    #primer-viewer .ps-alignments td:nth-child(-n+2){white-space:normal;overflow-wrap:anywhere;max-width:16em}
+    #primer-viewer .ps-alignments .ps-seq{gap:clamp(0px,calc(.3cqi - 3px),2px)}
+    #primer-viewer .ps-alignments .ps-seq span{min-width:clamp(1ch,calc(1cqi - .5px),14px);padding-inline:0}
+    @container (max-width:700px){
+      #primer-viewer .ps-alignments .ps-seq{gap:1px}
+      #primer-viewer .ps-alignments .ps-seq span{min-width:12px}
+    }
     @media(max-width:1050px){#primer-viewer .ps-filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
     @media(max-width:700px){body{padding:10px}#primer-viewer .ps-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:440px){#primer-viewer .ps-filters{grid-template-columns:1fr}#primer-viewer .ps-logo{width:72px;height:45px}#primer-viewer .ps-detail dl{grid-template-columns:1fr}}
@@ -138,28 +166,40 @@
 <body>
 <main id="primer-viewer">
   <header class="ps-top">
-    <div class="ps-brand"><img class="ps-logo" src="./assets/nucleye-eye.svg" width="88" height="55" alt=""><div><h1 class="ps-wordmark" style="margin:0">Nucl<span>Eye</span><small class="ps-version">v0.0.0</small></h1><div class="ps-sub">Suivi des primers & sondes</div></div></div>
+    <div class="ps-brand"><img class="ps-logo" src="./assets/nucleye-eye.svg" width="88" height="55" alt=""><div><h1 class="ps-wordmark" style="margin:0">Nucl<span>Eye</span><small class="ps-version">v0.1.0</small></h1><div class="ps-sub">Suivi des primers & sondes</div></div></div>
   </header>
   <div class="ps-body">
     <div class="ps-filters">
       <label>Virus<select id="ps-virus" aria-label="Virus"></select><span id="ps-virus-updated" class="ps-sub" aria-live="polite"></span></label>
       <div class="ps-filter"><label for="ps-assay">Set de primers</label><select id="ps-assay" aria-label="Set de primers" disabled></select><a id="ps-assay-reference" class="ps-reference" target="_blank" rel="noopener noreferrer" hidden>Référence ↗</a></div>
-      <div class="ps-filter"><span id="ps-country-label">Pays</span><details id="ps-country" class="ps-multi"><summary aria-labelledby="ps-country-label ps-country-selection"><span id="ps-country-selection">Tous les pays</span></summary><div class="ps-filter-menu"><button type="button" id="ps-country-reset" data-filter-reset="country" aria-pressed="true" disabled>Tous les pays</button><div id="ps-country-options" class="ps-filter-options" role="group" aria-label="Pays à inclure"></div></div></details></div>
-      <div class="ps-filter"><span id="ps-year-label">Années</span><details id="ps-year" class="ps-multi"><summary aria-labelledby="ps-year-label ps-year-selection"><span id="ps-year-selection">Toutes les années</span></summary><div class="ps-filter-menu"><button type="button" id="ps-year-reset" data-filter-reset="year" aria-pressed="true" disabled>Toutes les années</button><div id="ps-year-options" class="ps-filter-options" role="group" aria-label="Années à inclure"></div></div></details></div>
-      <label>Représentants<select id="ps-dedup"><option value="all">Toutes les séquences</option><option value="unique">Unique</option><option value="country">Unique (pays)</option><option value="month">Unique (mois)</option><option value="month-country" selected>Unique (mois, pays)</option></select></label>
+      <div class="ps-filter" data-sequence-filter><span id="ps-country-label">Pays</span><details id="ps-country" class="ps-multi"><summary aria-labelledby="ps-country-label ps-country-selection"><span id="ps-country-selection">Tous les pays</span></summary><div class="ps-filter-menu"><button type="button" id="ps-country-reset" data-filter-reset="country" aria-pressed="true" disabled>Tous les pays</button><div id="ps-country-options" class="ps-filter-options" role="group" aria-label="Pays à inclure"></div></div></details></div>
+      <div class="ps-filter" data-sequence-filter><span id="ps-year-label">Années</span><details id="ps-year" class="ps-multi"><summary aria-labelledby="ps-year-label ps-year-selection"><span id="ps-year-selection">Toutes les années</span></summary><div class="ps-filter-menu"><button type="button" id="ps-year-reset" data-filter-reset="year" aria-pressed="true" disabled>Toutes les années</button><div id="ps-year-options" class="ps-filter-options" role="group" aria-label="Années à inclure"></div></div></details></div>
+      <label data-sequence-filter>Représentants<select id="ps-dedup"><option value="all">Toutes les séquences</option><option value="unique">Unique</option><option value="country">Unique (pays)</option><option value="month">Unique (mois)</option><option value="month-country" selected>Unique (mois, pays)</option></select></label>
     </div>
     <div id="ps-loading" class="ps-loading" role="status">Chargement…</div>
     <div id="ps-error" class="ps-error" role="alert" hidden></div>
+    <section id="ps-position-report" class="ps-panel" aria-labelledby="ps-qc-title" hidden>
+      <div class="ps-head"><h2 id="ps-qc-title" style="font-size:16px">Mismatches par position</h2>
+        <label id="ps-qc-control" class="ps-coordinate-control" hidden>Amorce ou sonde<select id="ps-qc-oligo"></select></label>
+      </div>
+      <dl id="ps-qc-oligos" aria-label="Amorces et sonde du set" hidden></dl>
+      <p id="ps-qc-status" class="ps-sub"></p>
+      <figure id="ps-qc-figure" style="margin:12px 0 0" hidden>
+        <figcaption class="ps-sub">Position dans l’oligo et nombre de mismatches / séquences évaluables. La hauteur indique le pourcentage de mismatches.</figcaption>
+        <ol id="ps-qc-chart"></ol>
+      </figure>
+    </section>
     <div id="ps-results" class="ps-sections" hidden>
       <div class="ps-metrics" aria-live="polite">
         <div class="ps-metric"><span>Représentants retenus</span><strong id="ps-count" class="ps-value"></strong><span id="ps-count-caption" class="ps-sub"></span></div>
       </div>
       <section class="ps-panel">
-        <div class="ps-head"><h2 style="font-size:16px">Mismatches par position</h2><div class="ps-tabs" aria-label="Oligos affichés"><button type="button" data-oligo="all" aria-pressed="true">Les 3</button><button type="button" data-oligo="F" aria-pressed="false">Forward</button><button type="button" data-oligo="P" aria-pressed="false">Sonde</button><button type="button" data-oligo="R" aria-pressed="false">Reverse</button></div></div>
+        <div class="ps-head"><h2 style="font-size:16px">Mismatches par position</h2><label class="ps-coordinate-control" id="ps-coordinate-control" hidden>Coordonnées<select id="ps-coordinate-system"></select></label><div class="ps-tabs" aria-label="Oligos affichés"><button type="button" data-oligo="all" aria-pressed="true">Les 3</button><button type="button" data-oligo="F" aria-pressed="false">Forward</button><button type="button" data-oligo="P" aria-pressed="false">Sonde</button><button type="button" data-oligo="R" aria-pressed="false">Reverse</button></div></div>
+        <div id="ps-coordinate-key" class="ps-sub" aria-live="polite" hidden></div>
         <div id="ps-oligo-panels" class="ps-oligo-panels"></div>
-        <div class="ps-legend"><span><i class="ps-dot mm"></i>Substitution</span></div>
+        <div class="ps-legend"><span><i class="ps-dot mm"></i>Substitution</span><span><i class="ps-dot del"></i>Délétion</span><span><i class="ps-dot ins"></i>Insertion après la position (+)</span></div>
       </section>
-      <section class="ps-panel">
+      <section class="ps-panel ps-alignments">
         <div class="ps-head"><h2 style="font-size:16px">Séquences & alignements</h2><label class="ps-table-filter"><input id="ps-only-mm" type="checkbox"><span id="ps-only-mm-label">Avec mismatch sur l’oligo affiché</span></label></div>
         <div class="ps-scroll"><table><thead><tr id="ps-table-head"></tr></thead><tbody id="ps-rows"></tbody></table></div>
         <div class="ps-bottom"><span id="ps-table-status" aria-live="polite"></span><div class="ps-pages"><button id="ps-prev" type="button" aria-label="Page précédente">←</button><span id="ps-page"></span><button id="ps-next" type="button" aria-label="Page suivante">→</button></div></div>
@@ -183,14 +223,18 @@
   const iupac = {A:'A', C:'C', G:'G', T:'T', R:'AG', Y:'CT', S:'CG', W:'AT', K:'GT', M:'AC', B:'CGT', D:'AGT', H:'ACT', V:'ACG', N:'ACGT'};
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const pct = (n, d) => d ? (100*n/d).toLocaleString('fr-FR', {maximumFractionDigits:1}) + ' %' : '-';
+  const isDeletion = status => status === 'deletion' || status === 'alignment_deletion';
   const compatible = (base, primer) => canonical.includes(base) && iupac[primer].includes(base);
   let sets = [], viruses = [], rows = [], current = [], visible = [], positionStats = {};
   const pageSize = 10;
   let selectedOligo = 'all', positions = {F:0,P:0,R:0}, page = 0, loadVersion = 0;
+  let sortColumn = null, sortDirection = 'ascending';
+  const countryNames = new Intl.Collator('fr');
   const expandedPositions = new Set();
   const shownRoles = () => selectedOligo === 'all' ? roles : [selectedOligo];
   const dataCache = new Map();
-  let currentReference = null;
+  let currentReference = null, currentRegion = null;
+  const coordinatePreferences = new Map();
   const multiFilters = {
     country:{selected:new Set(),options:[],all:'Tous les pays',plural:'pays'},
     year:{selected:new Set(),options:[],all:'Toutes les années',plural:'années'}
@@ -199,9 +243,9 @@
   const activeSet = () => sets.find(s => s.id === state().a);
   const refFor = role => activeSet().oligos[role].sequence;
   const target = (row, role) => row.targets[state().a]?.[role] ?? 'N'.repeat(refFor(role).length);
-  const complete = row => roles.every(role => /^[ACGT]+$/.test(target(row, role)));
   const mm = (seq, ref) => [...seq].reduce((n,b,i) => n + (canonical.includes(b) && !compatible(b, ref[i]) ? 1 : 0), 0);
-  const signature = row => JSON.stringify(roles.map(role => [row.targets[state().a]?.[role] ?? null, row.targetStatus[role]]));
+  const signature = (row, assay, displayedRoles) => displayedRoles.map(role =>
+    [row.targets[assay][role], row.targetStatus[role].map(status => isDeletion(status) ? 'deletion' : status), row.insertions[role], row.unknownInsertionIdentity[role] ? row.id : null]);
   const periodKey = date => date.year === null ? null : date.month === null ? String(date.year) : `${date.year}-${String(date.month).padStart(2,'0')}`;
   const precisionNames = {day:'jour', month:'mois', year:'année', unknown:'inconnue', unparsed:'non interprétée'};
   function parseDate(raw) {
@@ -225,7 +269,8 @@
       const oligos = {};
       for (const role of roles) {
         const entry = set.oligos?.[role];
-        assert(typeof entry?.sequence === 'string' && /^[ACGTRYSWKMBDHVN]+$/i.test(entry.sequence), `Set ${set.id}, ${role} : séquence IUPAC manquante ou invalide.`);
+        assert(typeof entry?.sequence === 'string' && entry.sequence.length, `Set ${set.id}, ${role} : la séquence de l’oligo manque dans le profil exporté.`);
+        assert(/^[ACGTRYSWKMBDHVN]+$/i.test(entry.sequence), `Set ${set.id}, ${role} : la séquence de l’oligo contient un caractère hors de l’alphabet IUPAC.`);
         assert(['+','-'].includes(entry.strand) && Number.isInteger(entry.reference_start) && entry.reference_start >= 1 && Number.isInteger(entry.reference_end) && entry.reference_end >= entry.reference_start && entry.reference_end-entry.reference_start+1 === entry.sequence.length, `Set ${set.id}, ${role} : coordonnées invalides.`);
         assert(Array.isArray(entry.reference_positions) && entry.reference_positions.length === entry.sequence.length && entry.reference_positions.every((p,i) => p === (entry.strand === '+' ? entry.reference_start+i : entry.reference_end-i)), `Set ${set.id}, ${role} : positions invalides.`);
         oligos[role] = {...entry, name:typeof entry.name === 'string' ? entry.name : names[role], sequence:entry.sequence.toUpperCase()};
@@ -241,6 +286,17 @@
       seen.add(virus.id);
       assert(typeof virus.name === 'string' && virus.name.trim(), `Virus ${virus.id} : nom manquant.`);
       assert(typeof virus.reference?.id === 'string' && virus.reference.id.trim() && Number.isInteger(virus.reference.length) && virus.reference.length > 0, `Virus ${virus.id} : référence invalide.`);
+      const regions = virus.reference.regions ?? [];
+      assert(Array.isArray(regions), `Virus ${virus.id} : liste de régions invalide.`);
+      const regionIds = new Set();
+      for (const region of regions) {
+        assert(region && typeof region.id === 'string' && /^[A-Za-z0-9_-]+$/.test(region.id) && !regionIds.has(region.id) &&
+          typeof region.name === 'string' && region.name.trim() &&
+          Number.isInteger(region.start) && Number.isInteger(region.end) &&
+          region.start >= 1 && region.start <= region.end && region.end <= virus.reference.length,
+          `Virus ${virus.id} : région de référence invalide.`);
+        regionIds.add(region.id);
+      }
       assert(Array.isArray(virus.sets) && virus.sets.length, `Virus ${virus.id} : aucun set.`);
       const setIds = new Set();
       for (const set of virus.sets) {
@@ -267,26 +323,61 @@
       const oligos = record.targets[set.id];
       assert(oligos && typeof oligos === 'object' && !Array.isArray(oligos), `${record.id} : cibles invalides.`);
       targets[set.id] = {};
-      const targetStatus = {};
+      const targetStatus = {}, insertions = {};
+      const sourceInsertions = record.target_insertions ?? {};
+      assert(typeof sourceInsertions === 'object' && !Array.isArray(sourceInsertions) &&
+        Object.keys(sourceInsertions).every(role => roles.includes(role)), `${record.id} : carte des insertions invalide.`);
+      const confirmedDeletions = record.confirmed_deletions ?? [];
+      assert(Array.isArray(confirmedDeletions) && confirmedDeletions.every(d =>
+        d?.reference_id === data.reference.id && Number.isInteger(d.start) && Number.isInteger(d.end) &&
+        d.start >= 1 && d.start <= d.end && d.end <= data.reference.length &&
+        typeof d.source === 'string' && d.source.trim()), `${record.id} : preuve de délétion invalide.`);
       for (const role of roles) {
         const seq = oligos[role];
         assert(seq == null || (typeof seq === 'string' && /^[ACGTRYSWKMBDHVN-]+$/i.test(seq) && seq.length === set.oligos[role].sequence.length), `${record.id}, ${role} : alphabet ou longueur incompatible avec l’oligo.`);
         targets[set.id][role] = seq == null ? null : seq.toUpperCase();
         const bases = targets[set.id][role];
+        const events = sourceInsertions[role] ?? [];
+        assert(Array.isArray(events), `${record.id}, ${role} : liste d’insertions attendue.`);
+        insertions[role] = {};
+        for (const event of events) {
+          const position = event?.after_position, length = event?.length;
+          assert(Number.isInteger(position) && position >= 1 && position < set.oligos[role].sequence.length &&
+                 Number.isSafeInteger(length) && length > 0 && !Object.hasOwn(insertions[role],position),
+                 `${record.id}, ${role} : position ou longueur d’insertion invalide ou dupliquée.`);
+          const sequence = event.sequence;
+          assert(sequence == null || (typeof sequence === 'string' && sequence.length === length && /^[ACGTRYSWKMBDHVN]+$/i.test(sequence)),
+                 `${record.id}, ${role} : séquence d’insertion invalide.`);
+          insertions[role][position] = {length, sequence:sequence?.toUpperCase() ?? null};
+        }
         const statuses = record.target_status?.[role] ?? [...(bases ?? ' '.repeat(set.oligos[role].sequence.length))].map(base =>
           bases == null ? 'unavailable' : canonical.includes(base) ? 'base' : base === '-' ? 'unknown_gap' : 'ambiguous');
         assert(Array.isArray(statuses) && statuses.length === set.oligos[role].sequence.length, `${record.id}, ${role} : statuts de couverture invalides.`);
         assert(statuses.every((status,i) => {
           const base = bases?.[i];
           return status === 'base' ? canonical.includes(base) : status === 'ambiguous' ? !!base && base !== '-' && !canonical.includes(base) :
-            ['deletion','unknown_gap'].includes(status) ? base === '-' : status === 'uncovered' ? base == null || base === '-' || base === 'N' :
+            (isDeletion(status) || status === 'unknown_gap') ? base === '-' : status === 'uncovered' ? base == null || base === '-' || base === 'N' :
             status === 'unavailable' && bases == null;
         }), `${record.id}, ${role} : bases et statuts incompatibles.`);
-        targetStatus[role] = statuses;
+        // Earlier exports used "deletion" for every internal alignment gap.
+        targetStatus[role] = statuses.map((status,i) => {
+          if (bases?.[i] !== '-') return status;
+          const position = set.oligos[role].reference_positions[i];
+          if (confirmedDeletions.some(d => d.start <= position && position <= d.end)) return 'deletion';
+          if (status === 'alignment_deletion') return record.ncbi_unverified ? 'unknown_gap' : status;
+          return status === 'deletion' ? 'unknown_gap' : status;
+        });
       }
-      assert(!roles.some(role => targetStatus[role].includes('uncovered')), `${record.id} : la séquence ne couvre pas le set complet. Régénérer les JSON avec scripts/update_data.py.`);
-      const insertionRoles = roles.filter(role => record.target_notes?.[role]?.reason === 'insertion_in_target');
-      return {id:record.id, location:{raw:loc.raw ?? null, countryCode:loc.country_code?.toUpperCase() ?? null, country:loc.country ?? null, region:loc.region ?? null, locality:loc.locality ?? null}, collectionDate:parseDate(record.collection_date), targets, targetStatus, insertionRoles};
+      const unplacedInsertions = roles.filter(role => record.target_notes?.[role]?.reason === 'insertion_in_target' &&
+        !Object.keys(insertions[role]).length);
+      // Les anciens profils limités aux bases alignées ne renseignent pas les insertions.
+      const insertionAssessed = Object.fromEntries(roles.map(role => [role,
+        !unplacedInsertions.includes(role) && (Array.isArray(record.target_status?.[role]) || Object.hasOwn(sourceInsertions,role))]));
+      const unknownInsertionIdentity = Object.fromEntries(roles.map(role => [role,
+        unplacedInsertions.includes(role) || Object.values(insertions[role]).some(event => event.sequence == null)]));
+      const coverageComplete = !unplacedInsertions.length && roles.every(role => targetStatus[role].every(status =>
+        status === 'base' || isDeletion(status)));
+      return {id:record.id, location:{raw:loc.raw ?? null, countryCode:loc.country_code?.toUpperCase() ?? null, country:loc.country ?? null, region:loc.region ?? null, locality:loc.locality ?? null}, collectionDate:parseDate(record.collection_date), targets, targetStatus, coverageComplete, confirmedDeletions, insertions, insertionAssessed, unplacedInsertions, unknownInsertionIdentity};
     });
   }
   async function readJSON(file) {
@@ -329,6 +420,35 @@
     renderFilter('country',countries.map(c => ({value:c,label:c})).concat(rows.some(r => !r.location.country) ? [{value:'unknown',label:'Non renseigné'}] : []),previous.c);
     renderFilter('year',years.map(y => ({value:String(y),label:String(y)})).concat(rows.some(r => r.collectionDate.year === null) ? [{value:'unknown',label:'Non renseignée'}] : []),previous.y);
   }
+  function interval(start, end) {
+    return start === end ? String(start) : `${start}-${end}`;
+  }
+  function coordinateLabel(start, end = start) {
+    const genomic = (first, last) => `${currentReference.id}:${interval(first,last)}`;
+    const region = currentRegion;
+    if (!region) return genomic(start,end);
+    const parts = [];
+    if (start < region.start) parts.push(`${genomic(start,Math.min(end,region.start-1))} (hors ${region.name})`);
+    if (start <= region.end && end >= region.start) {
+      const first = Math.max(start,region.start) - region.start + 1;
+      const last = Math.min(end,region.end) - region.start + 1;
+      parts.push(`${region.name}:${interval(first,last)}`);
+    }
+    if (end > region.end) parts.push(`${genomic(Math.max(start,region.end+1),end)} (hors ${region.name})`);
+    return parts.join(' - ');
+  }
+  function selectCoordinates() {
+    const regions = currentReference.regions ?? [];
+    const selected = coordinatePreferences.get(currentReference.id);
+    currentRegion = regions.find(region => region.id === selected) ?? null;
+    const control = $('ps-coordinate-system'), key = $('ps-coordinate-key');
+    control.innerHTML = option('', 'Génome entier') + regions.map(region => option(region.id,region.name)).join('');
+    control.value = currentRegion?.id ?? '';
+    $('ps-coordinate-control').hidden = regions.length === 0;
+    key.hidden = !currentRegion;
+    key.textContent = currentRegion
+      ? `${currentRegion.name} 1-${currentRegion.end-currentRegion.start+1} = ${currentReference.id}:${interval(currentRegion.start,currentRegion.end)}` : '';
+  }
   function renderCitation(citation) {
     const link = $('ps-assay-reference');
     link.hidden = true;
@@ -343,6 +463,66 @@
     link.title = [citation.label, typeof citation.title === 'string' ? citation.title : ''].filter(Boolean).join(' - ');
     link.setAttribute('aria-label', `Référence : ${citation.label} (nouvel onglet)`);
     link.hidden = false;
+  }
+  function renderPositionReport(data) {
+    const {qc_by_position:report, report_source:source, evaluated_sequences:total} = data;
+    const calculated = source === 'pooled_alignment';
+    assert(!calculated || (report !== undefined && Number.isSafeInteger(total) && total >= 0),
+      'Effectif total du bilan calculé invalide.');
+    const select = $('ps-qc-oligo'), chart = $('ps-qc-chart');
+    const labels = data.set.oligo_names, oligoList = $('ps-qc-oligos');
+    oligoList.replaceChildren();
+    if (labels !== undefined) {
+      assert(labels && roles.every(role => typeof labels[role] === 'string' && labels[role].trim()),
+        'Noms des amorces et de la sonde incomplets.');
+      oligoList.innerHTML = roles.map(role => `<div><dt>${esc(names[role])}</dt><dd>${esc(labels[role])}</dd></div>`).join('');
+    }
+    oligoList.hidden = labels === undefined;
+    select.replaceChildren();
+    chart.replaceChildren();
+    select.onchange = null;
+    const supplied = report !== undefined;
+    if (supplied) {
+      assert(Array.isArray(report) && report.length, 'Bilan par position vide ou invalide.');
+      const oligos = new Set();
+      for (const series of report) {
+        assert(typeof series?.oligo === 'string' && series.oligo.trim() && !oligos.has(series.oligo) &&
+          Array.isArray(series.positions) && series.positions.length, 'Nom d’oligo manquant, dupliqué ou sans positions.');
+        oligos.add(series.oligo);
+        let previous = 0;
+        for (const row of series.positions) {
+          assert(Number.isSafeInteger(row?.position) && row.position > previous &&
+            Number.isSafeInteger(row.evaluables) && Number.isSafeInteger(row.mismatches) &&
+            row.mismatches >= 0 && row.mismatches <= row.evaluables && (!calculated || row.evaluables <= total),
+            'Positions ou effectifs invalides dans le bilan.');
+          previous = row.position;
+        }
+        select.add(new Option(series.oligo));
+      }
+      const drawReport = () => {
+        const {oligo, positions} = report[select.selectedIndex];
+        chart.setAttribute('aria-label', 'Mismatches par position - ' + oligo);
+        chart.innerHTML = positions.map(({position, evaluables, mismatches}) => {
+          const count = evaluables ? `${mismatches}/${evaluables}` : 'Non évaluable';
+          const percent = evaluables ? pct(mismatches, evaluables) : 'Non évaluable';
+          const bar = mismatches ? `<span class="ps-bar observed" style="height:${100*mismatches/evaluables}%"></span>` : '';
+          return `<li title="Position ${position} - ${percent}"><span class="ps-column${evaluables ? '' : ' ps-unmeasured'}" aria-hidden="true">${bar}</span>` +
+            `<strong>${position}</strong><small>${count}</small></li>`;
+        }).join('');
+      };
+      select.onchange = drawReport;
+      drawReport();
+    }
+    let status = 'Aucun résultat par position fourni pour les amorces et sondes de ce set.';
+    if (calculated) {
+      status = `Bilan calculé sur l’alignement commun. Séquences retenues sur les trois oligos : ${total.toLocaleString('fr-FR')}. Les effectifs regroupent tous les onglets.`;
+    } else if (supplied) {
+      status = 'Bilan importé, commun aux onglets. Le fichier source détermine quelles séquences entrent dans ces pourcentages.';
+    }
+    $('ps-qc-status').textContent = status;
+    $('ps-qc-control').hidden = !supplied;
+    $('ps-qc-figure').hidden = !supplied;
+    $('ps-position-report').hidden = false;
   }
   function loadVirus() {
     const virus = viruses.find(v => v.id === $('ps-virus').value);
@@ -359,6 +539,9 @@
     const previous = resetFilters ? {c:[],y:[]} : state();
     renderCitation(null);
     $('ps-error').hidden = true; $('ps-results').hidden = true;
+    $('ps-position-report').hidden = true;
+    $('ps-tooltip').hidden = true;
+    root.querySelectorAll('[data-sequence-filter]').forEach(control => {control.hidden = true});
     $('ps-loading').hidden = false; $('ps-assay').disabled = true;
     setFilterLoading(true);
     try {
@@ -367,13 +550,26 @@
       if (version !== loadVersion) return;
       assert(data.virus_id === virus.id && data.set?.id === descriptor.id && data.set?.name === descriptor.name, `${descriptor.file} : virus ou set incorrect.`);
       assert(data.reference?.id === virus.reference.id && data.reference?.length === virus.reference.length, `${descriptor.file} : référence différente du catalogue.`);
+      const reportWithoutKind = data.set.kind == null && !Object.hasOwn(data, 'records') &&
+        !Object.hasOwn(data.set, 'oligos') && (data.set.citation || data.qc_by_position || data.coverage);
+      if (['position_report', 'amplicon_coverage'].includes(data.set.kind) || reportWithoutKind) {
+        assert(data.coordinate_system == null || data.coordinate_system === '1-based-inclusive', `${descriptor.file} : système de coordonnées inconnu.`);
+        assert(data.schema_version === 1, 'Format de bilan par position inconnu.');
+        renderCitation(data.set.citation);
+        renderPositionReport(data);
+        sets = []; rows = []; current = []; visible = [];
+        if (resetFilters) updateFilters(previous);
+        return;
+      }
       assert(data.coordinate_system === '1-based-inclusive', `${descriptor.file} : système de coordonnées inconnu.`);
       const loadedSet = validateSets({schema_version:data.schema_version,sets:[data.set]})[0];
       assert(roles.every(role => loadedSet.oligos[role].reference_end <= virus.reference.length), `${descriptor.file} : oligo hors référence.`);
-      const loadedRows = validateRecords(data,loadedSet);
+      const loadedRows = validateRecords(data,loadedSet).filter(row => row.coverageComplete);
       sets = [loadedSet]; rows = loadedRows; currentReference = virus.reference;
+      selectCoordinates();
       renderCitation(loadedSet.citation);
       updateFilters(previous);
+      root.querySelectorAll('[data-sequence-filter]').forEach(control => {control.hidden = false});
       page = 0; positions = {F:0,P:0,R:0}; expandedPositions.clear();
       $('ps-only-mm').checked = false;
       $('ps-results').hidden = false;
@@ -389,7 +585,7 @@
     }
     return a.id.localeCompare(b.id);
   }
-  function retain(filtered, mode) {
+  function retain(filtered, mode, assay, displayedRoles) {
     const sorted = [...filtered].sort(newestFirst);
     if (mode === 'all') return sorted.map(r => ({...r, members:[r]}));
     assert(['unique','country','month','month-country'].includes(mode), 'Mode de représentants inconnu.');
@@ -399,66 +595,114 @@
     for (const r of sorted) {
       const country = r.location.countryCode || r.location.country?.trim().normalize('NFKC').toLocaleLowerCase('fr'), period = periodKey(r.collectionDate);
       const missing = byMonth && !period;
-      const key = missing ? 'id:' + r.id : JSON.stringify([signature(r),byCountry ? country || null : null,byMonth ? period : null]);
+      const key = missing ? 'id:' + r.id : JSON.stringify([signature(r,assay,displayedRoles),byCountry ? country || null : null,byMonth ? period : null]);
       if (!buckets.has(key)) buckets.set(key, []);
       buckets.get(key).push(r);
     }
     return [...buckets.values()].map(members => ({...members[0], members}));
   }
+  const countryOf = row => row.location.country?.trim() || row.location.countryCode || null;
+  function countryPeriodKey(row) {
+    // Members are newest first. Keep the newest member of the first known country.
+    let first = row.members[0], country = countryOf(first);
+    for (const member of row.members) {
+      const candidate = countryOf(member);
+      if (candidate && (!country || countryNames.compare(candidate,country) < 0)) {
+        first = member;
+        country = candidate;
+      }
+    }
+    return {country, period:periodKey(first.collectionDate)};
+  }
+  function compareKnown(a,b,direction) {
+    if (a === null || b === null) return Number(a === null) - Number(b === null);
+    return direction * countryNames.compare(a,b);
+  }
   function groupMetadata(row) {
-    const countries = [...new Set(row.members.map(m => m.location.country || m.location.countryCode || 'Non renseigné'))].sort((a,b) => a.localeCompare(b,'fr'));
+    const countries = [...new Set(row.members.map(m => countryOf(m) || 'Non renseigné'))].sort(countryNames.compare);
     const periods = [...new Set(row.members.map(m => periodKey(m.collectionDate) || 'Date inconnue'))].sort();
     const knownCountries = countries.filter(c => c !== 'Non renseigné');
     const countryText = countries.length === 1 ? countries[0] : `${knownCountries.length} pays${countries.includes('Non renseigné') ? ' + non renseigné' : ''}`;
     const periodText = periods.length === 1 ? periods[0] : `${periods.length} périodes`;
     return {countries,periods,countryText,periodText};
   }
-  function profileLabel(row) {
-    return roles.map(role => {
+  function profileLabel(row, displayedRoles) {
+    return displayedRoles.map(role => {
       const ref = refFor(role);
-      const differences = [...target(row,role)].flatMap((base,i) => base === ref[i] ? [] : [`${ref[i]}${i+1}${base}${compatible(base,ref[i]) ? ' (compatible)' : ''}`]);
-      return `${role} : ${differences.join(' + ') || 'identique'}`;
-    }).join(' · ');
+      const seq = target(row,role), statuses = row.targetStatus[role];
+      const known = statuses.filter(status => status === 'base').length;
+      const deleted = statuses.filter(isDeletion).length;
+      const insertions = Object.entries(row.insertions[role]).map(([p,event]) => `+${event.length} nt après ${p}`);
+      if (!known) return `${role} : ${[deleted ? `${deleted} nt en délétion` : 'non évaluable', ...insertions].join(' - ')}`;
+      const differences = [...seq].flatMap((base,i) => statuses[i] !== 'base' || base === ref[i] ? [] : [`${ref[i]}${i+1}${base}${compatible(base,ref[i]) ? ' (compatible)' : ''}`]);
+      const label = differences.join(' + ') || (known === ref.length && !insertions.length && !row.unplacedInsertions.includes(role) ? 'identique' : 'aucune substitution observée');
+      return `${role} : ${label}${known < ref.length ? ` (${known}/${ref.length} bases appelées)` : ''}${deleted ? ` - ${deleted} nt en délétion` : ''}${insertions.length ? ' - '+insertions.join(' - ') : ''}`;
+    }).join(' - ');
   }
   function countPosition(role, index) {
-    const counts = {A:0,T:0,G:0,C:0,N:0,other:0,deletion:0,unavailable:0,unknown_gap:0};
+    const counts = {A:0,T:0,G:0,C:0,N:0,other:0,deletion:0,uncovered:0,unavailable:0,unknown_gap:0};
+    const boundary = index + 1 < refFor(role).length ? {carriers:0, callable:0, bases:0} : null;
     for (const row of current) {
-      const status = row.targetStatus[role][index], base = target(row,role)[index];
+      const statuses = row.targetStatus[role], status = statuses[index], base = target(row,role)[index];
+      if (boundary) {
+        const length = row.insertions[role][index+1]?.length;
+        if (length) {
+          boundary.carriers++;
+          boundary.callable++;
+          boundary.bases += length;
+        } else if (row.insertionAssessed[role] && status === 'base' && statuses[index+1] === 'base') {
+          boundary.callable++;
+        }
+      }
       if (status === 'base') counts[base]++;
       else if (status === 'ambiguous') counts[base === 'N' ? 'N' : 'other']++;
+      else if (isDeletion(status)) counts.deletion++;
       else counts[status]++;
     }
     const known = canonical.reduce((n,b) => n+counts[b],0);
     const matches = canonical.filter(b => compatible(b,refFor(role)[index])).reduce((n,b) => n+counts[b],0);
-    return {counts, known, mism:known-matches, deletionDenominator:known+counts.deletion};
+    return {counts, known, mism:known-matches, deletionCallable:known+counts.deletion, boundary};
+  }
+  function insertionSummary(boundary, role, index, unit) {
+    const positions = activeSet().oligos[role].reference_positions;
+    const left = positions[index], right = positions[index+1];
+    const junction = coordinateLabel(Math.min(left,right),Math.max(left,right));
+    const label = `Insertion entre ${index+1} et ${index+2} de l’oligo (${junction})`;
+    if (!boundary.callable) return `${label} : fréquence non évaluable.`;
+    return `${label} : ${pct(boundary.carriers,boundary.callable)} (${boundary.carriers}/${boundary.callable} ${unit} évaluables) - ${boundary.bases} nt insérés au total`;
   }
   function distributionText(role, index) {
     const s = positionStats[role][index], unit = state().d === 'all' ? 'séquences' : 'représentants';
-    return `${names[role]} · position ${index+1} · base attendue du primer : ${refFor(role)[index]}\n` +
+    return `${names[role]} - position ${index+1} de l’oligo - ${coordinateLabel(activeSet().oligos[role].reference_positions[index])} - base attendue du primer : ${refFor(role)[index]}\n` +
       canonical.map(b => `${b} : ${pct(s.counts[b],s.known)} (${s.counts[b]}/${s.known})`).join('\n') +
       `\nMismatches (substitutions) : ${pct(s.mism,s.known)} (${s.mism}/${s.known})` +
       `\nInformatifs : ${s.known}/${current.length} ${unit}` +
-      (s.counts.deletion ? `\nDélétions : ${pct(s.counts.deletion,s.deletionDenominator)} (${s.counts.deletion}/${s.deletionDenominator})` : '') +
+      `\nDélétions : ${pct(s.counts.deletion,s.deletionCallable)} (${s.counts.deletion}/${s.deletionCallable} - bases A/C/G/T et délétions)` +
+      (s.boundary ? '\n'+insertionSummary(s.boundary,role,index,unit) : '') +
+      (s.counts.uncovered ? `\nNon couvertes : ${s.counts.uncovered}` : '') +
       `\nBases ambiguës : ${s.counts.N+s.counts.other}` +
-      (s.counts.unavailable ? ` · Non évaluables : ${s.counts.unavailable}` : '') +
-      (s.counts.unknown_gap ? ` · Gaps non classés : ${s.counts.unknown_gap}` : '');
+      (s.counts.unavailable ? ` - Non évaluables : ${s.counts.unavailable}` : '') +
+      (s.counts.unknown_gap ? ` - Gaps indéterminés : ${s.counts.unknown_gap}` : '');
   }
   function distributionHTML(role, index) {
     const s = positionStats[role][index], c = s.counts, oligo = activeSet().oligos[role];
     const grouped = state().d !== 'all';
     const mode = $('ps-dedup').selectedOptions[0].textContent;
-    return `<div class="ps-tip-title">${names[role]} · position ${index+1}</div>
+    return `<div class="ps-tip-title">${names[role]} - position ${index+1} de l’oligo</div>
       <div>Base attendue du primer : <strong>${esc(refFor(role)[index])}</strong></div>
-      <div class="ps-small">5′ → 3′ · ${esc(currentReference.id)}:${oligo.reference_positions[index]} (${oligo.strand})</div>
+      <div class="ps-small">5′ → 3′ - ${esc(coordinateLabel(oligo.reference_positions[index]))} (${oligo.strand})</div>
       <div class="ps-frequency-bar" role="img" aria-label="${esc(canonical.map(b => b+' '+pct(c[b],s.known)).join(', '))}">${canonical.map(b => `<span data-nucleotide="${b}" style="width:${s.known ? 100*c[b]/s.known : 0}%;background:${nucleotideColors[b]}"></span>`).join('')}</div>
       <div class="ps-frequency-rows">${canonical.map(b => `<div class="ps-frequency-row" data-frequency="${b}"><i class="ps-swatch" style="background:${nucleotideColors[b]}"></i><strong>${b}</strong><span class="ps-frequency-value">${pct(c[b],s.known)}</span><span class="ps-frequency-count">${c[b]}/${s.known}</span></div>`).join('')}</div>
-      <div class="ps-tip-summary"><div><strong>Mismatches : ${pct(s.mism,s.known)}</strong> <span class="ps-small">(${s.mism}/${s.known} · substitutions)</span></div>
+      <div class="ps-tip-summary"><div><strong>Mismatches : ${pct(s.mism,s.known)}</strong> <span class="ps-small">(${s.mism}/${s.known} - substitutions)</span></div>
       <div><strong>${s.known}</strong> ${grouped ? 'représentants informatifs' : 'séquences informatives'} sur ${current.length}</div>
-      ${c.deletion ? `<div>Délétions : <strong>${pct(c.deletion,s.deletionDenominator)}</strong> (${c.deletion}/${s.deletionDenominator})<div class="ps-small">Gaps internes · dénominateur : A/T/G/C + délétions</div></div>` : ''}</div>
-      <div class="ps-tip-excluded">Ambiguës : ${c.N+c.other} <span class="ps-small">(N : ${c.N} · autres : ${c.other})</span>
-      ${c.unavailable ? `<br>Non évaluables : ${c.unavailable} <span class="ps-small">(cible avec insertion ou indisponible)</span>` : ''}
-      ${c.unknown_gap ? `<br>Gaps non classés : ${c.unknown_gap}` : ''}</div>
-      <div class="ps-small" style="margin-top:9px">${esc(mode)}${grouped ? ' · Poids : 1 par représentant' : ''}</div>`;
+      <div>Délétions : <strong>${pct(c.deletion,s.deletionCallable)}</strong> (${c.deletion}/${s.deletionCallable}) <span class="ps-small">- A/C/G/T et délétions</span></div>
+      ${s.boundary ? `<div>${esc(insertionSummary(s.boundary,role,index,grouped ? 'représentants' : 'séquences'))}</div>` : ''}
+      </div>
+      <div class="ps-tip-excluded">Ambiguës : ${c.N+c.other} <span class="ps-small">(N : ${c.N} - autres : ${c.other})</span>
+      ${c.unavailable ? `<br>Non évaluables : ${c.unavailable} <span class="ps-small">(cible indisponible)</span>` : ''}
+      ${c.uncovered ? `<br>Non couvertes : ${c.uncovered}` : ''}
+      ${c.unknown_gap ? `<br>Gaps indéterminés : ${c.unknown_gap}` : ''}</div>
+      <div class="ps-small" style="margin-top:9px">${esc(mode)}${grouped ? ' - Poids : 1 par représentant' : ''}</div>`;
   }
   function showPosition(role, index, expand = true) {
     positions[role] = Math.max(0, Math.min(index, positionStats[role].length-1));
@@ -473,40 +717,75 @@
   function renderOligo(role) {
     const oligo = activeSet().oligos[role], ref = oligo.sequence;
     positions[role] = Math.min(positions[role],ref.length-1);
-    const buttons = [...ref].map((b,i) => `<button class="ps-pos${positionStats[role][i].mism ? ' has-mm' : ''}" type="button" data-position="${i}" data-site="${i}" data-role="${role}" aria-pressed="false" aria-label="${esc(distributionText(role,i))}"><span class="ps-column"><span class="ps-bar" style="height:${positionStats[role][i].known ? 100*positionStats[role][i].mism/positionStats[role][i].known : 0}%"></span></span><span class="ps-base">${b}</span><span class="ps-small">${i+1}</span></button>`).join('');
-    return `<div class="ps-oligo-panel" data-panel-role="${role}"><div class="ps-context" style="margin-bottom:8px"><span id="ps-oligo-title-${role}"><strong>${esc(oligo.name)}</strong> · ${ref.length} nt · ${esc(currentReference.id)}:${oligo.reference_start}-${oligo.reference_end} (${oligo.strand})</span><span>5′ → 3′</span></div><div class="ps-base-scroll"><div class="ps-bases" style="--ps-length:${ref.length}" aria-label="${names[role]} : mismatches par position">${buttons}</div></div><div id="ps-position-info-${role}" class="ps-site-info" hidden></div></div>`;
+    const buttons = [...ref].map((b,i) => {
+      const s = positionStats[role][i];
+      const frequencies = [['mm',s.mism,s.known], ['del',s.counts.deletion,s.deletionCallable],
+                           ['ins',s.boundary?.carriers ?? 0,s.boundary?.callable ?? 0]];
+      const bars = frequencies.map(([cls,count,denominator]) =>
+        `<span class="ps-bar ${cls}${count ? ' observed' : ''}" style="height:${denominator ? 100*count/denominator : 0}%"></span>`).join('');
+      const marker = s.boundary?.carriers ? '<sup class="ps-ins-mark" aria-hidden="true">+</sup>' : '';
+      return `<button class="ps-pos${s.mism ? ' has-mm' : ''}" type="button" data-position="${i}" data-site="${i}" data-role="${role}" aria-pressed="false" aria-label="${esc(distributionText(role,i))}"><span class="ps-column" aria-hidden="true">${bars}</span><span class="ps-base">${b}${marker}</span><span class="ps-small">${i+1}</span></button>`;
+    }).join('');
+    return `<div class="ps-oligo-panel" data-panel-role="${role}"><div class="ps-context" style="margin-bottom:8px"><span id="ps-oligo-title-${role}"><strong>${esc(oligo.name)}</strong> - ${ref.length} nt - ${esc(coordinateLabel(oligo.reference_start,oligo.reference_end))} (${oligo.strand})</span><span>5′ → 3′</span></div><div class="ps-base-scroll"><div class="ps-bases" style="--ps-length:${ref.length}" aria-label="${names[role]} : mismatches par position">${buttons}</div></div><div id="ps-position-info-${role}" class="ps-site-info" hidden></div></div>`;
+  }
+  function mismatchLabel(row, role) {
+    const statuses = row.targetStatus[role], known = statuses.filter(status => status === 'base').length;
+    const deleted = statuses.filter(isDeletion).length;
+    const parts = [];
+    if (known) {
+      const mismatches = mm(target(row,role),refFor(role));
+      parts.push(known === statuses.length ? `${mismatches} MM` : `${mismatches} MM sur ${known}/${statuses.length} nt`);
+    }
+    if (deleted) parts.push(`${deleted} nt en délétion`);
+    const inserted = Object.values(row.insertions[role]).reduce((total,event) => total+event.length,0);
+    if (inserted) parts.push(`+${inserted} nt insérés`);
+    return parts.join(' - ') || 'Non évaluable';
   }
   function draw() {
-    const {c,y,d} = state(), displayedRoles = shownRoles();
-    const filtered = rows.filter(r => (!c.length || c.includes(r.location.country || 'unknown')) && (!y.length || y.includes(r.collectionDate.year === null ? 'unknown' : String(r.collectionDate.year))) && (!$('ps-only-mm').checked || displayedRoles.some(role => mm(target(r,role),refFor(role))>0)));
-    current = retain(filtered,d);
+    const {a,c,y,d} = state(), displayedRoles = shownRoles();
+    const filtered = rows.filter(r => (!c.length || c.includes(r.location.country || 'unknown')) && (!y.length || y.includes(r.collectionDate.year === null ? 'unknown' : String(r.collectionDate.year))) && (!$('ps-only-mm').checked || displayedRoles.some(role => mm(target(r,role),refFor(role))>0 || r.targetStatus[role].some(isDeletion) || Object.keys(r.insertions[role]).length)));
+    current = retain(filtered,d,a,displayedRoles);
     $('ps-count').textContent = current.length; $('ps-count-caption').textContent = `${filtered.length} séquences avant regroupement`;
-    for (const role of roles) {
+    for (const role of displayedRoles) {
       positionStats[role] = [...refFor(role)].map((primer,i) => countPosition(role,i));
     }
     $('ps-oligo-panels').innerHTML = displayedRoles.map(renderOligo).join('');
     displayedRoles.forEach(role => showPosition(role,positions[role],false));
     root.querySelectorAll('[data-oligo]').forEach(b => b.setAttribute('aria-pressed',String(b.dataset.oligo===selectedOligo)));
     visible = current;
+    const direction = sortDirection === 'descending' ? -1 : 1;
+    if (sortColumn === 'count') {
+      visible = [...current].sort((a,b) => direction*(a.members.length-b.members.length) || a.id.localeCompare(b.id));
+    } else if (sortColumn === 'country') {
+      const keys = new Map(current.map(row => [row,countryPeriodKey(row)]));
+      visible = [...current].sort((a,b) => {
+        const x = keys.get(a), y = keys.get(b);
+        return compareKnown(x.country,y.country,direction) || compareKnown(x.period,y.period,-direction) || a.id.localeCompare(b.id);
+      });
+    }
     const pages = Math.max(1,Math.ceil(visible.length/pageSize)); page = Math.min(page,pages-1);
-    $('ps-only-mm-label').textContent = selectedOligo === 'all' ? 'Avec mismatch sur au moins un des trois oligos' : 'Avec mismatch sur l’oligo affiché';
+    $('ps-only-mm-label').textContent = selectedOligo === 'all' ? 'Avec substitution ou indel sur au moins un oligo' : 'Avec substitution ou indel sur l’oligo affiché';
     const allShown = selectedOligo === 'all';
-    $('ps-table-head').innerHTML = `<th scope="col">Identifiant</th><th scope="col">Pays · période</th>${displayedRoles.map(role => `<th scope="col">${names[role]} · 5′ → 3′</th>`).join('')}${allShown ? '' : '<th scope="col" class="ps-right"><abbr title="Mismatches">MM</abbr></th>'}<th scope="col" class="ps-right">Séquences<br>représentées</th>`;
+    const countSort = sortColumn === 'count' ? sortDirection : 'none';
+    const countrySort = sortColumn === 'country' ? sortDirection : 'none';
+    const nextSort = countSort === 'descending' ? 'croissant' : 'décroissant';
+    const nextCountry = countrySort === 'ascending' ? 'de Z à A, puis période croissante' : 'de A à Z, puis période décroissante';
+    const arrow = order => order === 'none' ? '↕' : order === 'descending' ? '↓' : '↑';
+    $('ps-table-head').innerHTML = `<th scope="col">Identifiant</th><th scope="col" aria-sort="${countrySort}"><button type="button" class="ps-table-sort" id="ps-sort-country" aria-label="Pays - période, trier par pays ${nextCountry}" title="Groupes : premier pays par ordre alphabétique, puis sa période la plus récente">Pays - période <span aria-hidden="true">${arrow(countrySort)}</span></button></th>${displayedRoles.map(role => `<th scope="col">${names[role]} - 5′ → 3′</th>`).join('')}${allShown ? '' : '<th scope="col" class="ps-right"><abbr title="Mismatches">MM</abbr></th>'}<th scope="col" class="ps-right" aria-sort="${countSort}"><button type="button" class="ps-table-sort" id="ps-sort-count" aria-label="Séquences représentées, trier par nombre ${nextSort}">Séquences <span aria-hidden="true">${arrow(countSort)}</span><br>représentées</button></th>`;
     $('ps-rows').innerHTML = visible.slice(page*pageSize,(page+1)*pageSize).map(row => {
       const meta = groupMetadata(row);
       const alignmentCells = displayedRoles.map(role => {
-        const seq = target(row,role), ref = refFor(role), mismatches = mm(seq,ref), ambiguous = /[^ACGT]/.test(seq);
-        const deletions = row.targetStatus[role].filter(s => s === 'deletion').length;
-        const uncertain = row.targetStatus[role].some(s => !['base','deletion'].includes(s));
+        const seq = target(row,role), ref = refFor(role);
         const bases = `<div class="ps-seq" aria-label="${names[role]} : ${seq}">${[...seq].map((b,i) => {
           const status = row.targetStatus[role][i], mismatch = status === 'base' && !compatible(b,ref[i]);
-          const cls = mismatch ? 'mm' : status === 'deletion' ? 'del' : status === 'base' ? '' : 'nn';
-          const displayed = status === 'uncovered' ? '·' : status === 'unavailable' ? '?' : b;
-          return `<span class="${cls}" data-site="${i}" data-role="${role}"${mismatch || status === 'deletion' ? ` tabindex="0" aria-label="${esc(distributionText(role,i))}"` : ''}>${displayed}</span>`;
+          const cls = mismatch ? 'mm' : isDeletion(status) ? 'del' : status === 'base' ? '' : 'nn';
+          const displayed = status === 'uncovered' ? '-' : status === 'unavailable' || status === 'unknown_gap' ? '?' : b;
+          const title = status === 'uncovered' ? ' title="Position non couverte"' : status === 'unknown_gap' ? ' title="Gap d’alignement indéterminé"' : status === 'alignment_deletion' ? ' title="Délétion observée dans l’alignement"' : status === 'deletion' ? ' title="Délétion"' : '';
+          return `<span class="${cls}" data-site="${i}" data-role="${role}"${title}${mismatch || isDeletion(status) ? ` tabindex="0" aria-label="${esc(distributionText(role,i))}"` : ''}>${displayed}</span>`;
         }).join('')}</div>`;
-        return `<td>${bases}${allShown ? `<div class="ps-mm-count">${mismatches} MM${deletions ? ` · ${deletions} dél.` : ''}${uncertain ? ' + ?' : ''}</div>` : ''}</td>`;
+        return `<td>${bases}${allShown ? `<div class="ps-mm-count">${mismatchLabel(row,role)}</div>` : ''}</td>`;
       }).join('');
-      const singleCount = allShown ? '' : `<td class="ps-right">${mm(target(row,selectedOligo),refFor(selectedOligo))}${/[^ACGT]/.test(target(row,selectedOligo))?' + ?':''}</td>`;
+      const singleCount = allShown ? '' : `<td class="ps-right">${mismatchLabel(row,selectedOligo)}</td>`;
       return `<tr><td>${identifierLink(row.id)}</td><td>${esc(meta.countryText)}<div class="ps-sub">${esc(meta.periodText)}</div></td>${alignmentCells}${singleCount}<td class="ps-right"><button class="ps-id" type="button" data-row="${esc(row.id)}" title="Afficher les détails et les membres du groupe" aria-label="Afficher les détails de ${esc(row.id)} et ses ${row.members.length} séquences représentées">${row.members.length}</button></td></tr>`;
     }).join('') || `<tr><td colspan="${allShown ? 6 : 5}">Aucune séquence pour ces filtres.</td></tr>`;
     $('ps-table-status').textContent = `${visible.length} ${d === 'all' ? 'séquences' : 'représentants'}`;
@@ -518,7 +797,14 @@
   function detail(id) {
     const row = current.find(r => r.id === id); if (!row) return;
     const date = row.collectionDate, loc = row.location, meta = groupMetadata(row);
-    $('ps-detail').innerHTML = `<div class="ps-head"><strong>${identifierLink(row.id)}</strong><button type="button" id="ps-close">Fermer</button></div><dl><dt>Date du représentant</dt><dd>${esc(date.raw || 'Non renseignée')} · ${precisionNames[date.precision]}</dd><dt>Lieu du représentant</dt><dd>${esc(loc.raw || [loc.country,loc.region,loc.locality].filter(Boolean).join(' / ') || 'Non renseigné')}</dd>${row.insertionRoles.length ? `<dt>Zone non évaluable</dt><dd>Insertion dans la cible : ${row.insertionRoles.join(', ')}</dd>` : ''}<dt>Profil</dt><dd class="ps-inline-profile">${profileLabel(row)}</dd><dt>Pays du groupe</dt><dd>${esc(meta.countries.join(', '))}</dd><dt>Périodes du groupe</dt><dd>${esc(meta.periods.join(', '))}</dd><dt>Séquences représentées</dt><dd>${row.members.length}</dd><dt>Membres</dt><dd>${row.members.map(m => identifierLink(m.id)).join(', ')}</dd></dl>`;
+    const displayedRoles = shownRoles();
+    const unplacedInsertions = row.unplacedInsertions.filter(role => displayedRoles.includes(role));
+    const evidence = row.confirmedDeletions.filter(d => displayedRoles.some(role => {
+      const oligo = activeSet().oligos[role];
+      return d.start <= oligo.reference_end && d.end >= oligo.reference_start;
+    })).map(d => `${esc(coordinateLabel(d.start,d.end))} - ${esc(d.source)}`).join('<br>');
+    $('ps-detail').innerHTML = `<div class="ps-head"><strong>${identifierLink(row.id)}</strong><button type="button" id="ps-close">Fermer</button></div><dl><dt>Date du représentant</dt><dd>${esc(date.raw || 'Non renseignée')} - ${precisionNames[date.precision]}</dd><dt>Lieu du représentant</dt><dd>${esc(loc.raw || [loc.country,loc.region,loc.locality].filter(Boolean).join(' / ') || 'Non renseigné')}</dd>${unplacedInsertions.length ? `<dt>Insertion non localisée</dt><dd>${unplacedInsertions.join(', ')} (ancien export)</dd>` : ''}${evidence ? `<dt>Délétions documentées du représentant</dt><dd>${evidence}</dd>` : ''}<dt>Profil</dt><dd class="ps-inline-profile">${profileLabel(row,displayedRoles)}</dd><dt>Pays du groupe</dt><dd>${esc(meta.countries.join(', '))}</dd><dt>Périodes du groupe</dt><dd>${esc(meta.periods.join(', '))}</dd><dt>Séquences représentées</dt><dd>${row.members.length}</dd><dt>Membres</dt><dd>${row.members.map(m => identifierLink(m.id)).join(', ')}</dd></dl>`;
+    $('ps-detail').dataset.row = id;
     $('ps-detail').hidden = false;
   }
   function moveTooltip(event, cell) {
@@ -540,6 +826,14 @@
     if (event.target.id === 'ps-virus') { loadVirus(); return; }
     if (event.target.id === 'ps-assay') { loadSet(); return; }
     if (!$('ps-loading').hidden) return;
+    if (event.target.id === 'ps-coordinate-system') {
+      const detailId = $('ps-detail').hidden ? null : $('ps-detail').dataset.row;
+      coordinatePreferences.set(currentReference.id,event.target.value);
+      selectCoordinates();
+      draw();
+      if (detailId) detail(detailId);
+      return;
+    }
     const key = event.target.dataset.filter;
     if (key && multiFilters[key]) {
       const selected = multiFilters[key].selected;
@@ -576,6 +870,15 @@
     else if(b.dataset.oligo){selectedOligo=b.dataset.oligo;positions={F:0,P:0,R:0};expandedPositions.clear();page=0;draw()}
     else if(b.dataset.closePosition){expandedPositions.delete(b.dataset.closePosition);showPosition(b.dataset.closePosition,positions[b.dataset.closePosition],false)}
     else if(b.dataset.position!==undefined)showPosition(b.dataset.role,Number(b.dataset.position));
+    else if(b.id === 'ps-sort-count' || b.id === 'ps-sort-country'){
+      const column = b.id === 'ps-sort-country' ? 'country' : 'count';
+      if (column === sortColumn) sortDirection = sortDirection === 'ascending' ? 'descending' : 'ascending';
+      else sortDirection = column === 'country' ? 'ascending' : 'descending';
+      sortColumn = column;
+      page = 0;
+      draw();
+      $(b.id).focus({preventScroll:true});
+    }
     else if(b.dataset.row)detail(b.dataset.row);
     else if(b.id==='ps-prev'){page--;draw()}
     else if(b.id==='ps-next'){page++;draw()}

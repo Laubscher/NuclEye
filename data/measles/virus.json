@@ -2,6 +2,7 @@
   "schema_version": 1,
   "id": "measles",
   "name": "Rougeole",
+  "default_set": "Rougeole_CDC",
   "reference_id": "AB016162",
   "taxid": 11234,
   "last_updated": "2026-12-11",
