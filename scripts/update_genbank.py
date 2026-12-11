@@ -26,7 +26,7 @@ from urllib.request import Request, urlopen
 import uuid
 import xml.etree.ElementTree as ET
 
-from update_data import DNA, DataError, read_fasta, read_json, read_metadata, require, unverified_status
+from update_data import DNA, DataError, describe_reference, read_fasta, read_json, read_metadata, require, unverified_status
 
 BASE_URL = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/'
 ACCESSION = re.compile(r'[A-Za-z][A-Za-z0-9_]*[0-9](?:\.[0-9]+)?\Z')
@@ -337,6 +337,102 @@ def annotation_rejection(record, config):
     return None
 
 
+MEASLES_VACCINE_STRAINS = {
+    'aik-c', 'cam-70', 'changchun-47', 'edmonston-zagreb', 'leningrad-16',
+    'moraten', 'rubeovax', 'schwarz', 'shanghai-191',
+}
+MEASLES_GENOTYPE = r'(?:A|B[1-3]|C[12]|D(?:10|11|[1-9])|E|F|G[1-3]|H[12])'
+MEASLES_GENOTYPE_LABEL = re.compile(r'\bgenotype\s*[:=]?\s*(' + MEASLES_GENOTYPE + r')(?![a-z0-9])', re.I)
+MEASLES_SURVEILLANCE_NAME = re.compile(
+    r'\bMV[si]/[^\s\[\]]+/[^\s\[\]]+\s*\[(' + MEASLES_GENOTYPE + r')\]', re.I)
+MEASLES_IDENTITY_TERMS = (
+    r'wild[- ]type|(?:live )?attenuated|vaccine(?:[- ]derived)?|(?:strain|virus) of vaccine origin|'
+    r'(?:strain|isolate)(?: [\w./-]+)?|virus|seed(?: lot)?|lot|vial|mmr|measles|edmonston|'
+    r'genotype\s*[:=]?\s*' + MEASLES_GENOTYPE + r'|mv[si]/\S+|' +
+    '|'.join(re.escape(name) for name in sorted(MEASLES_VACCINE_STRAINS)))
+MEASLES_IDENTITY = re.compile(r'(?:' + MEASLES_IDENTITY_TERMS + r')(?:\s+(?:' + MEASLES_IDENTITY_TERMS + r'))*', re.I)
+
+
+def measles_identity_labels(field, text):
+    """Recognise whole identity labels. Free prose may refer to a contact or control."""
+    if field == 'definition':
+        match = re.match(r'^(?:measles (?:virus|morbillivirus)|morbillivirus hominis)\s+(.+)', text)
+        if not match:
+            return []
+        # GenBank titles commonly separate the isolate identity from the sequence description.
+        text = re.sub(r',\s*(?:(?:complete|partial|nearly complete|whole)\b.*|genomic rna.*)$', '', match[1])
+    if re.search(r'\b(?:recipient|contact|vaccinated|immuni[sz]ed|control|exposed|comparison|compared)\b', text):
+        return []
+    labels = []
+    for clause in text.split(';'):
+        label = ' '.join(clause.strip(' .').replace('(', ' ').replace(')', ' ').split())
+        if MEASLES_IDENTITY.fullmatch(label):
+            labels.append(label)
+        elif field == 'source.genotype' and re.fullmatch(MEASLES_GENOTYPE, label, re.I):
+            labels.append('genotype ' + label)
+    return labels
+
+
+def classify_measles_origin(record):
+    """Assign a provenance from deposited source annotations and retain the evidence."""
+    fields = {}
+    if record.get('definition'):
+        fields['definition'] = [record['definition']]
+    qualifiers = record.get('qualifiers', {})
+    for key in ('strain', 'isolate', 'genotype', 'isolation_source', 'note'):
+        values = qualifiers.get(key, [])
+        if values:
+            fields['source.' + key] = [values] if isinstance(values, str) else list(values)
+
+    def decision(origin, reason, keys):
+        return origin, {'reason': reason, 'fields': {key: fields[key] for key in fields if key in keys}}
+
+    definition = record.get('definition') or ''
+    if re.match(r'^\s*UNVERIFIED\s*:', definition, re.I):
+        return decision('origine_a_verifier', 'notice GenBank non vérifiée', {'definition'})
+
+    genotypes, genotype_fields, vaccine, wild, ambiguous = set(), set(), set(), set(), set()
+    negative_vaccine, negative_wild = set(), set()
+    for field, values in fields.items():
+        for raw in values:
+            value = raw.lower().strip().replace('–', '-').replace('‑', '-')
+            if re.search(r'\b(?:recombinant|chimeric|engineered|vector|mixed infection|coinfection|co-infection)\b', value):
+                ambiguous.add(field)
+            if re.search(r'\b(?:not (?:a |the )?|non[- ])vaccine(?:[- ]derived)?(?: strain| virus)?\b|'
+                         r'\bvaccine (?:strain|origin) (?:was )?(?:excluded|ruled out)\b', value):
+                negative_vaccine.add(field)
+            if re.search(r'\b(?:not (?:a |the )?|non[- ])wild[- ]type\b', value):
+                negative_wild.add(field)
+            # Genotype lists are ambiguous even if only the first label follows "genotype".
+            if re.search(r'\bgenotypes?\s*[:=]?\s*' + MEASLES_GENOTYPE +
+                         r'\s*(?:[,/&+]|and\b|or\b)\s*' + MEASLES_GENOTYPE + r'(?![a-z0-9])', value, re.I):
+                ambiguous.add(field)
+            for label in measles_identity_labels(field, value):
+                calls = MEASLES_GENOTYPE_LABEL.findall(label) + MEASLES_SURVEILLANCE_NAME.findall(label)
+                if calls:
+                    genotypes.update(call.upper() for call in calls)
+                    genotype_fields.add(field)
+                if field in ('source.strain', 'source.isolate') and label in MEASLES_VACCINE_STRAINS:
+                    vaccine.add(field)
+                if re.search(r'\b(?:vaccine[- ]derived (?:measles )?(?:strain|virus)|vaccine (?:strain|seed(?: lot)?)|'
+                             r'(?:strain|virus) of vaccine origin)\b', label):
+                    vaccine.add(field)
+                if field == 'source.isolation_source' and re.fullmatch(r'(?:measles |mmr )?vaccine(?: (?:lot|vial))?', label):
+                    vaccine.add(field)
+                if re.search(r'\bwild[- ]type\b', label):
+                    wild.add(field)
+
+    non_a_fields = genotype_fields if genotypes - {'A'} else set()
+    if ambiguous or len(genotypes) > 1 or (vaccine and (wild or non_a_fields or negative_vaccine)) or (wild and negative_wild):
+        return decision('origine_a_verifier', 'annotation ambiguë ou contradictoire',
+                        ambiguous | vaccine | wild | genotype_fields | negative_vaccine | negative_wild)
+    if vaccine:
+        return decision('vaccinal', 'origine vaccinale indiquée dans le dépôt', vaccine)
+    if wild or non_a_fields:
+        return decision('non_vaccinal_documente', 'type sauvage ou génotype hors A déclaré', wild | non_a_fields)
+    return decision('origine_a_verifier', 'origine insuffisamment documentée', fields)
+
+
 def record_metadata(record, config, known_countries):
     qualifiers = record['qualifiers']
     dates = qualifiers.get('collection_date', [])
@@ -386,6 +482,8 @@ def local_state(folder):
     metadata = read_json(folder / 'metadata.json')
     read_metadata(folder / 'metadata.json', set(alignment) - {reference_id})
     known = {base_accession(key) for key in alignment}
+    _, reference_aliases = describe_reference(virus, references[reference_id])
+    known.update(base_accession(key) for key in reference_aliases)
     country_codes = {}
     for row in metadata['records']:
         gb = row.get('genbank') or {}
@@ -517,6 +615,14 @@ def update(folder, config, start, end, *, dry_run=False, client=None, aligner=ad
             accepted[acc] = retained
             originals[acc] = original
             metadata_row = record_metadata(record, config, country_codes)
+            if virus.get('id') == 'measles':
+                metadata_row['origin'], metadata_row['origin_evidence'] = classify_measles_origin(record)
+                for key in ('strain', 'isolate'):
+                    names = record['qualifiers'].get(key, [])
+                    if names:
+                        if len(names) == 1:
+                            metadata_row['strain'] = names[0]
+                        break
             metadata_row['sequence_processing'] = {'trim_left': trim, 'trim_right': trim,
                 'original_length': len(original), 'retained_length': len(retained)}
             new_metadata.append(metadata_row)
